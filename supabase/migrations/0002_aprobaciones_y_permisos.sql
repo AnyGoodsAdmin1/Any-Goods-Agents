@@ -27,7 +27,8 @@ insert into public.permisos_agente (tarea, nivel, descripcion) values
   ('crear_borradores_correo',     'autonomo', 'Redactar borradores de correo (sin enviarlos)'),
   ('enviar_resumen_a_admin',      'autonomo', 'Enviar el resumen y la bandeja de aprobación a admin1@any-goods.com'),
   ('enviar_seguimientos_aprobados','autonomo','Enviar los seguimientos de una secuencia ya aprobada; se detiene si la marca responde'),
-  ('informes_amazon_lectura',     'autonomo', 'Leer datos de Amazon (solo lectura) y producir informes y recomendaciones'),
+  ('analizar_datos_entregados',   'autonomo', 'Analizar datos de Amazon que los socios entregan y producir informes y recomendaciones'),
+  ('solicitar_informacion_a_socios','autonomo','Pedir a los socios datos que solo ellos pueden consultar en Seller Central'),
   -- Requiere aprobación al inicio (puede ganar autonomía)
   ('enviar_primer_correo_marca',  'requiere_aprobacion', 'Enviar el primer correo (y su secuencia) a una marca'),
   ('responder_a_marca',           'requiere_aprobacion', 'Responder un correo entrante de una marca'),
@@ -38,6 +39,7 @@ insert into public.permisos_agente (tarea, nivel, descripcion) values
   -- Prohibido (nunca, sin importar el historial)
   ('aceptar_precios_o_terminos',  'prohibido', 'Aceptar precios, descuentos, MOQ, exclusividad o cualquier término comercial'),
   ('firmar_o_comprometer',        'prohibido', 'Firmar contratos, cartas de intención u órdenes de compra'),
+  ('acceso_seller_central',       'prohibido', 'Entrar, consultar o conectarse a Seller Central, a la cuenta de vendedor o a sus APIs, ni siquiera para leer'),
   ('cambios_en_amazon',           'prohibido', 'Cambiar cualquier cosa en Amazon: configuración, precios, listings, PPC, envíos, usuarios'),
   ('configuracion_correo',        'prohibido', 'Cambiar configuración de correo, dominios, DNS, reenvíos o filtros'),
   ('cuentas_bancarias_y_pagos',   'prohibido', 'Acceder o mover dinero, pagos, tarjetas o cuentas bancarias'),
@@ -111,6 +113,26 @@ drop trigger if exists aprobaciones_validar on public.aprobaciones;
 create trigger aprobaciones_validar before insert or update on public.aprobaciones
   for each row execute function public.validar_aprobacion();
 
+-- ───────────────────────── SOLICITUDES DE INFORMACIÓN A LOS SOCIOS ─────────────────────────
+-- Los agentes NO acceden a Seller Central. Si necesitan un dato de la cuenta, lo piden aquí;
+-- un socio lo consulta personalmente y responde por correo ("RESPUESTA I-0003 ...").
+create table if not exists public.solicitudes_informacion (
+  num           bigserial unique,
+  codigo        text generated always as ('I-' || lpad(num::text, 4, '0')) stored primary key,
+  agente        text not null,
+  marca_id      uuid references public.marcas(id) on delete set null,
+  pregunta      text not null,               -- qué dato se necesita, concreto
+  para_que      text,                        -- por qué lo necesita el agente
+  donde_buscar  text,                        -- guía para el socio: menú de Seller Central / reporte a descargar
+  estado        text not null default 'pendiente'
+                  check (estado in ('pendiente','respondida','no_disponible','cancelada')),
+  solicitada_en timestamptz not null default now(),
+  respuesta     text,
+  respondida_por text,                       -- admin1@any-goods.com o info@any-goods.com
+  respondida_en timestamptz
+);
+create index if not exists solicitudes_estado_idx on public.solicitudes_informacion (estado);
+
 -- ───────────────────────── BITÁCORA (todo lo que hace el agente) ─────────────────────────
 create table if not exists public.bitacora (
   id        bigserial primary key,
@@ -127,7 +149,7 @@ create index if not exists bitacora_fecha_idx on public.bitacora (fecha desc);
 do $$
 declare t text;
 begin
-  foreach t in array array['permisos_agente','aprobaciones','bitacora'] loop
+  foreach t in array array['permisos_agente','aprobaciones','solicitudes_informacion','bitacora'] loop
     execute format('alter table public.%I enable row level security', t);
     execute format('drop policy if exists socios_todo on public.%I', t);
     execute format('create policy socios_todo on public.%I for all to authenticated using (true) with check (true)', t);

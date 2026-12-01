@@ -24,6 +24,8 @@ APROBAR A-0012 A-0013
 RECHAZAR A-0014 la marca es muy pequeña
 CAMBIAR A-0015 el asunto debe mencionar su producto estrella
 ```
+- Para las **preguntas de los agentes** (datos de Amazon que solo ustedes consultan): `RESPUESTA I-0003 el dato` o
+  `NO DISPONIBLE I-0004`. Ver `docs/02-datos-de-amazon.md`.
 - `APROBAR TODO` aprueba todos los códigos **de ese resumen** (no los de otros).
 - Lo que no respondas queda pendiente; a los 7 días expira y **no se ejecuta**.
 - El agente responde en el hilo confirmando lo que entendió. Si algo no cuadra, corrígelo respondiendo de nuevo.

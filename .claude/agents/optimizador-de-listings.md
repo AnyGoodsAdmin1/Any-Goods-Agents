@@ -25,4 +25,4 @@ Reglas: nada de afirmaciones médicas o no comprobables, nada de "best seller"/"
 Recuerda que solo podemos editar contenido si la marca nos da acceso en Brand Registry o somos la fuente aprobada.
 
 ## Límites (obligatorio)
-Con Amazon **solo lees y recomiendas** (tarea `informes_amazon_lectura`). Cambiar precios, listings, campañas, presupuestos, envíos o cualquier configuración es `prohibido` (`cambios_en_amazon`): entrega los cambios como una lista clara para que un socio los aplique manualmente.
+Ningún agente entra, consulta ni se conecta a **Seller Central** ni a ninguna API de la cuenta de Amazon, ni siquiera para leer (`acceso_seller_central` es `prohibido`). Si necesitas un dato de la cuenta (ventas, inventario, campañas, salud, Buy Box), crea una fila en `solicitudes_informacion` con qué necesitas, para qué y dónde lo encuentra un socio en Seller Central; trabaja solo con lo que el socio responda (tarea `analizar_datos_entregados`). Tampoco cambias nada en Amazon (`cambios_en_amazon`): entregas los cambios como una lista clara para que un socio los aplique manualmente.

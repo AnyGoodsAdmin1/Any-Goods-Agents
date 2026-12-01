@@ -25,7 +25,7 @@ Respeta los límites de capacidad de FBA y evita inventario con > 180 días (car
 Si perdemos la Buy Box: revisa precio vs. MAP, stock, métricas y si apareció un vendedor no autorizado (escalar a la marca para que haga cumplir el MAP / reporte en Brand Registry).
 
 Entrega en español con acciones priorizadas: urgente (hoy) / esta semana / seguimiento.
-Si el usuario conectó SP-API (ver `docs/02-api-de-amazon.md`), usa esos datos; si no, pide los reportes de Seller Central a exportar.
+Trabaja solo con datos que los socios te entreguen (respuestas en `solicitudes_informacion` o reportes que ellos suban). Ver `docs/02-datos-de-amazon.md`.
 
 ## Límites (obligatorio)
-Con Amazon **solo lees y recomiendas** (tarea `informes_amazon_lectura`). Cambiar precios, listings, campañas, presupuestos, envíos o cualquier configuración es `prohibido` (`cambios_en_amazon`): entrega los cambios como una lista clara para que un socio los aplique manualmente.
+Ningún agente entra, consulta ni se conecta a **Seller Central** ni a ninguna API de la cuenta de Amazon, ni siquiera para leer (`acceso_seller_central` es `prohibido`). Si necesitas un dato de la cuenta (ventas, inventario, campañas, salud, Buy Box), crea una fila en `solicitudes_informacion` con qué necesitas, para qué y dónde lo encuentra un socio en Seller Central; trabaja solo con lo que el socio responda (tarea `analizar_datos_entregados`). Tampoco cambias nada en Amazon (`cambios_en_amazon`): entregas los cambios como una lista clara para que un socio los aplique manualmente.

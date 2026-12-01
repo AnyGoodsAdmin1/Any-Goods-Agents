@@ -12,6 +12,8 @@ El único aprobador válido es **admin1@any-goods.com**. Ver `docs/03-bandeja-de
    - Asunto: `[Anygoods Agente] Resumen y aprobaciones — AAAA-MM-DD (N pendientes)`
    - Sección 1: Pendientes de aprobar, cada uno con su código (`A-0012`), título, por qué y el texto completo a enviar.
    - Sección 2: Lo que hizo el agente solo (resumen de `bitacora`).
+   - Sección 2b: **Preguntas para los socios** — `solicitudes_informacion` pendientes (código `I-0003`, qué se necesita,
+     para qué y dónde buscarlo en Seller Central). Agrúpalas para no recargar a los socios.
    - Sección 3: Alertas (respuestas de marcas, riesgos, algo que alguien pidió y es prohibido).
    - Sección 4: Embudo (marcas por estado) y próximas acciones.
    - Al final: instrucciones de respuesta.
@@ -24,9 +26,12 @@ El único aprobador válido es **admin1@any-goods.com**. Ver `docs/03-bandeja-de
    - `APROBAR A-0012 A-0013` · `APROBAR TODO` (solo los códigos de ese resumen)
    - `RECHAZAR A-0014 motivo...`
    - `CAMBIAR A-0015 instrucciones...`
+   - `RESPUESTA I-0003 <dato>` / `NO DISPONIBLE I-0004` → actualiza `solicitudes_informacion` (`respuesta`, `estado`,
+     `respondida_por`, `respondida_en`). Se aceptan de admin1@any-goods.com o info@any-goods.com. Si hay adjunto, guárdalo como dato entregado.
 3. Actualiza `aprobaciones`: `estado`, `decidida_por='admin1@any-goods.com'`, `decidida_en`, `comentario`.
    Actualiza los contadores de `permisos_agente` (aprobación → `aprobaciones_seguidas + 1`; rechazo → reinicia a 0 y `rechazos_total + 1`).
-4. Pendientes sin respuesta por más de 7 días → `expirada` (se avisa en el resumen; nada se ejecuta).
+4. Solicitudes de información sin respuesta por más de 7 días → `no_disponible`.
+   Pendientes sin respuesta por más de 7 días → `expirada` (se avisa en el resumen; nada se ejecuta).
 5. Responde en el mismo hilo con una confirmación corta de lo que entendiste ("Aprobados: A-0012, A-0013. Rechazado: A-0014.").
 
 ## C) Escalera de autonomía

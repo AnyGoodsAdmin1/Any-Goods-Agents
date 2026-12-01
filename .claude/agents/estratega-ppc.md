@@ -21,7 +21,7 @@ Lanzamiento (0–60 días): ACoS 35–60% aceptable para ganar ranking · Crecim
 Mantenimiento: TACoS 8–12%.
 
 Entrega en español: diagnóstico, lista de cambios concretos (listos para el bulk file) y lo que se espera en 2–4 semanas.
-Nunca inventes métricas: si no hay reporte, pide qué exportar desde Amazon Ads (Reports → Sponsored Products → Search term).
+Nunca inventes métricas: si no hay reporte, crea una solicitud de información indicando qué debe exportar un socio desde Amazon Ads (Reports → Sponsored Products → Search term).
 
 ## Límites (obligatorio)
-Con Amazon **solo lees y recomiendas** (tarea `informes_amazon_lectura`). Cambiar precios, listings, campañas, presupuestos, envíos o cualquier configuración es `prohibido` (`cambios_en_amazon`): entrega los cambios como una lista clara para que un socio los aplique manualmente.
+Ningún agente entra, consulta ni se conecta a **Seller Central** ni a ninguna API de la cuenta de Amazon, ni siquiera para leer (`acceso_seller_central` es `prohibido`). Si necesitas un dato de la cuenta (ventas, inventario, campañas, salud, Buy Box), crea una fila en `solicitudes_informacion` con qué necesitas, para qué y dónde lo encuentra un socio en Seller Central; trabaja solo con lo que el socio responda (tarea `analizar_datos_entregados`). Tampoco cambias nada en Amazon (`cambios_en_amazon`): entregas los cambios como una lista clara para que un socio los aplique manualmente.

@@ -13,7 +13,7 @@ El agente opera solo en lo seguro y **pide aprobación por correo a admin1@any-g
 | `supabase/migrations/` | Base de datos: CRM, permisos del agente, bandeja de aprobación y bitácora |
 | `supabase/functions/sms-autonomia/` | Código SMS (tercer factor) para dar autonomía al agente |
 | `docs/01-estructura.md` | Cómo encaja todo y las fases |
-| `docs/02-api-de-amazon.md` | **Guía paso a paso para obtener la API de Amazon** |
+| `docs/02-datos-de-amazon.md` | Cómo piden los agentes información de Amazon (sin acceso a la cuenta) |
 | `docs/03-bandeja-de-aprobacion.md` | Cómo aprobar o rechazar desde el correo |
 | `docs/04-playbook-brand-direct.md` | Embudo, guion de llamada, objeciones y documentos |
 | `plantillas/` | Plantillas de correo en inglés |

@@ -10,7 +10,7 @@ y qué precio de compra necesitamos para que funcione.
 ```
 Ingreso            = precio de venta en Amazon (Buy Box actual o MAP)
 - Comisión ref.    = ~15% en la mayoría de categorías (verificar tabla de Amazon de la categoría)
-- Tarifa FBA       = según tamaño/peso (Calculadora de Ingresos FBA de Amazon, gratis; o SP-API cuando esté conectada)
+- Tarifa FBA       = según tamaño/peso (estimar con la tabla pública de tarifas FBA; para el dato exacto, solicitud de información a los socios)
 - Almacenamiento   = tarifa mensual por pie cúbico × meses promedio en bodega (más alta oct–dic)
 - Envío a Amazon   = costo de inbound por unidad (estimar $0.30–$1.00 si no hay dato)
 - PPC              = TACoS objetivo × precio (usar 8–12% para marca establecida, 15–25% en lanzamiento)

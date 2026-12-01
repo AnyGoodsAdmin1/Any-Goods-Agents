@@ -9,7 +9,7 @@ Mientras tanto, cualquiera puede correr una rutina a mano escribiendo en Claude 
 | 01 | `01-prospeccion.md` — buscar, investigar y calificar marcas; preparar correos | Diaria (días hábiles) | cazador, investigador, analista, redactor |
 | 02 | `02-aprobaciones-y-resumen.md` — procesar respuestas de admin1, ejecutar lo aprobado, enviar resumen | 1–2 veces al día | secretario, redactor |
 | 03 | `03-seguimientos.md` — revisar respuestas de marcas y enviar seguimientos de secuencias aprobadas | Diaria | redactor, negociador |
-| 04 | `04-operaciones-amazon.md` — informes de solo lectura (inventario, salud, Buy Box) | Cuando SP-API esté lista | gerente, estratega-ppc, optimizador |
+| 04 | `04-operaciones-amazon.md` — análisis con datos que entregan los socios (inventario, salud, Buy Box, PPC) | Semanal | gerente, estratega-ppc, optimizador |
 
 Requisitos para activarlas: proyecto de Supabase creado con las migraciones, y conectores de Gmail y Supabase
 habilitados para las tareas programadas.
