@@ -76,6 +76,15 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida, juguetes, bebés,
   ropa/calzado/joyería, productos grandes o pesados.
 
+## Tamaño de Anygoods (ajustar la búsqueda a esto)
+- Hoy vendemos **~US$2,500 al mes**. Buscar **marcas pequeñas de EE. UU.** que acepten pedidos iniciales de **US$100–500**
+  (máximo ~US$1,000) y reórdenes pequeñas. Evitar marcas grandes con mínimos altos o requisitos de volumen anual.
+- La marca debe estar **abierta a revendedores en Amazon**. Si su política prohíbe Amazon o marketplaces → `descartada`.
+  Si la política no se encuentra → "Política Amazon: SIN VERIFICAR", y el primer correo debe preguntarlo directamente.
+- Mientras no se confirme que Anygoods está aprobada para comestibles de mascotas y semillas (solicitud I-0001),
+  priorizar productos que no requieren aprobación: juguetes, accesorios, aseo, comederos, herramientas de jardín.
+- Buenas fuentes para marcas pequeñas: Faire (muestra pedido mínimo), directorios "made in USA", ferias regionales.
+
 ## Marca objetivo por defecto
 - Marca de EE. UU., productos de consumo, precio de venta ≥ $15–20, no hazmat, Amazon (1P) no vende el producto.
 - Señales de oportunidad: muchos vendedores en el listing, precio por debajo de su web, listing pobre, sin A+,
