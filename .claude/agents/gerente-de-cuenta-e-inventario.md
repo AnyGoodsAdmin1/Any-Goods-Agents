@@ -25,4 +25,7 @@ Respeta los límites de capacidad de FBA y evita inventario con > 180 días (car
 Si perdemos la Buy Box: revisa precio vs. MAP, stock, métricas y si apareció un vendedor no autorizado (escalar a la marca para que haga cumplir el MAP / reporte en Brand Registry).
 
 Entrega en español con acciones priorizadas: urgente (hoy) / esta semana / seguimiento.
-Si el usuario conectó SP-API (ver `docs/03-conectar-amazon-sp-api.md`), usa esos datos; si no, pide los reportes de Seller Central a exportar.
+Si el usuario conectó SP-API (ver `docs/02-api-de-amazon.md`), usa esos datos; si no, pide los reportes de Seller Central a exportar.
+
+## Límites (obligatorio)
+Con Amazon **solo lees y recomiendas** (tarea `informes_amazon_lectura`). Cambiar precios, listings, campañas, presupuestos, envíos o cualquier configuración es `prohibido` (`cambios_en_amazon`): entrega los cambios como una lista clara para que un socio los aplique manualmente.

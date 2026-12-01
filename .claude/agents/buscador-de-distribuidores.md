@@ -18,5 +18,5 @@ requisitos (resale certificate, EIN, referencias) · reputación (años, reseña
 
 ## Registro y entrega
 Inserta en `distribuidores` (y las marcas que maneja en `marcas_que_maneja`). Entrega en español una tabla priorizada
-y un borrador de correo de apertura de cuenta (en inglés, como borrador en Gmail, nunca enviado).
+y un borrador de correo de apertura de cuenta (en inglés, borrador en Gmail + fila en `aprobaciones` con tarea `contactar_distribuidor`). Busca solo en internet, sin herramientas pagas.
 Las marcas interesantes que descubras pásalas al `cazador-de-marcas` como prospectos (`fuente='distribuidor'`).

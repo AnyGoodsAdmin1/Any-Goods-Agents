@@ -1,0 +1,15 @@
+# Rutinas automáticas
+
+Cada rutina es un texto (prompt) que una **tarea programada de Claude** ejecuta sola, sin que nadie abra una sesión.
+**Los horarios todavía no están definidos.** Cuando los socios los decidan, se crean las tareas programadas con estos textos.
+Mientras tanto, cualquiera puede correr una rutina a mano escribiendo en Claude Code: "ejecuta la rutina 01".
+
+| # | Rutina | Frecuencia sugerida (por definir) | Agentes |
+|---|---|---|---|
+| 01 | `01-prospeccion.md` — buscar, investigar y calificar marcas; preparar correos | Diaria (días hábiles) | cazador, investigador, analista, redactor |
+| 02 | `02-aprobaciones-y-resumen.md` — procesar respuestas de admin1, ejecutar lo aprobado, enviar resumen | 1–2 veces al día | secretario, redactor |
+| 03 | `03-seguimientos.md` — revisar respuestas de marcas y enviar seguimientos de secuencias aprobadas | Diaria | redactor, negociador |
+| 04 | `04-operaciones-amazon.md` — informes de solo lectura (inventario, salud, Buy Box) | Cuando SP-API esté lista | gerente, estratega-ppc, optimizador |
+
+Requisitos para activarlas: proyecto de Supabase creado con las migraciones, y conectores de Gmail y Supabase
+habilitados para las tareas programadas.

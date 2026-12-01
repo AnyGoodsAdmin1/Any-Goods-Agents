@@ -23,3 +23,6 @@ o, si no hay, propone keywords razonadas marcadas como "por validar con datos".
 
 Reglas: nada de afirmaciones médicas o no comprobables, nada de "best seller"/"#1" sin respaldo, nada de pedir reseñas positivas.
 Recuerda que solo podemos editar contenido si la marca nos da acceso en Brand Registry o somos la fuente aprobada.
+
+## Límites (obligatorio)
+Con Amazon **solo lees y recomiendas** (tarea `informes_amazon_lectura`). Cambiar precios, listings, campañas, presupuestos, envíos o cualquier configuración es `prohibido` (`cambios_en_amazon`): entrega los cambios como una lista clara para que un socio los aplique manualmente.
