@@ -70,6 +70,12 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Compramos inventario por adelantado con órdenes recurrentes: flujo de caja para la marca sin gestionar Amazon.
 - Gestión de inventario FBA sin quiebres de stock y reportes mensuales.
 
+## Categorías objetivo (ver `docs/06-categorias.md`)
+- **Prioridad 1 (rotar una por semana):** Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza.
+- **Prioridad 2:** Herramientas y mejoras del hogar · Patio y jardín · Deportes y aire libre.
+- **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida, juguetes, bebés,
+  ropa/calzado/joyería, productos grandes o pesados.
+
 ## Marca objetivo por defecto
 - Marca de EE. UU., productos de consumo, precio de venta ≥ $15–20, no hazmat, Amazon (1P) no vende el producto.
 - Señales de oportunidad: muchos vendedores en el listing, precio por debajo de su web, listing pobre, sin A+,

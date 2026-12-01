@@ -18,7 +18,8 @@ con nosotros. Lee `CLAUDE.md` (criterios, reglas de autonomía). Tarea en `permi
 5. Marcas que manejan nuestros distribuidores (`distribuidores.marcas_que_maneja`).
 
 ## Proceso
-1. Categoría y cantidad: las define la rutina o el pedido (por defecto 15 marcas, categorías de consumo no restringidas).
+1. Categoría y cantidad: las define la rutina o el pedido (por defecto 15 marcas). Solo categorías de `docs/06-categorias.md`;
+   respeta las columnas "Qué buscar" y "Qué evitar". Nunca electrónica, baterías de litio ni productos grandes o pesados.
 2. Para cada candidata, revisa duplicados en Supabase (`lower(nombre)` o `sitio_web`). Si existe o tiene `no_contactar`, sáltala.
 3. Puntaje inicial 0–100:
    - Problema visible en Amazon que podemos resolver: hasta 35
