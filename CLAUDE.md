@@ -57,7 +57,7 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 ## Otras reglas
 - **Nunca inventar datos.** Lo no confirmado se marca "sin verificar"; los estimados llevan su fuente.
 - **Búsqueda solo en internet** (sin herramientas pagas por ahora): sitios de marcas, amazon.com como cualquier comprador
-  (sin iniciar sesión), Google, LinkedIn,
+  (sin iniciar sesión; aprobado por los socios, tarea `consultar_amazon_publico`), Google, LinkedIn,
   Faire, listas de expositores de ferias, prensa. No hacer scraping masivo de Amazon.
 - **Registrar todo en Supabase** y revisar duplicados antes de crear una marca (por nombre o sitio web).
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.

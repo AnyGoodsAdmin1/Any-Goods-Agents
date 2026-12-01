@@ -20,6 +20,7 @@ create table if not exists public.permisos_agente (
 insert into public.permisos_agente (tarea, nivel, descripcion) values
   -- Autónomo desde el día 1
   ('buscar_marcas_web',           'autonomo', 'Buscar marcas candidatas en internet (sin herramientas pagas)'),
+  ('consultar_amazon_publico',    'autonomo', 'Ver amazon.com como cualquier comprador, sin iniciar sesión (nunca Seller Central)'),
   ('investigar_marcas',           'autonomo', 'Investigar marcas, su presencia en Amazon y calificarlas'),
   ('buscar_contactos_publicos',   'autonomo', 'Encontrar contactos publicados (web, LinkedIn, prensa)'),
   ('calcular_rentabilidad',       'autonomo', 'Estimar márgenes, ROI y precio de compra máximo'),
