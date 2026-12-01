@@ -26,6 +26,7 @@ insert into public.permisos_agente (tarea, nivel, descripcion) values
   ('actualizar_crm',              'autonomo', 'Crear y actualizar registros en Supabase'),
   ('crear_borradores_correo',     'autonomo', 'Redactar borradores de correo (sin enviarlos)'),
   ('enviar_resumen_a_admin',      'autonomo', 'Enviar el resumen y la bandeja de aprobación a admin1@any-goods.com'),
+  ('notificar_telegram_socios',   'autonomo', 'Avisar por Telegram a los socios de aprobaciones, preguntas, sugerencias y problemas'),
   ('enviar_seguimientos_aprobados','autonomo','Enviar los seguimientos de una secuencia ya aprobada; se detiene si la marca responde'),
   ('analizar_datos_entregados',   'autonomo', 'Analizar datos de Amazon que los socios entregan y producir informes y recomendaciones'),
   ('solicitar_informacion_a_socios','autonomo','Pedir a los socios datos que solo ellos pueden consultar en Seller Central'),

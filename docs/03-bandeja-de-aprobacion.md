@@ -16,6 +16,9 @@ Agentes preparan trabajo ──► Supabase (tabla aprobaciones, estado "pendien
           el agente responsable ejecuta solo lo aprobado y lo anota en la bitácora
 ```
 
+Además del correo, Juan Pablo y Juan Pedro reciben un **aviso por Telegram** cuando hay algo pendiente
+(ver `docs/05-notificaciones-telegram.md`). El aviso solo informa: se aprueba respondiendo el correo.
+
 ## Cómo responder (copia y pega)
 Responde al correo-resumen, en el mismo hilo, con una o varias líneas:
 
@@ -68,17 +71,13 @@ Cuando una tarea que requiere aprobación acumula 20 aprobaciones seguidas sin r
 |---|---|---|
 | 1 | admin1@any-goods.com | Responde al correo de la solicitud: `APROBAR A-0021` |
 | 2 | info@any-goods.com | Responde desde su propia cuenta: `APROBAR A-0021` |
-| 3 | Celular del aprobador | Llega un SMS con un código de 6 dígitos (vale 15 minutos). admin1 o info responden el correo con `CODIGO A-0021 482913` |
+| 3 | Juan Pablo **o** Juan Pedro | Llega un mensaje de Telegram con botones **[Aprobar] [Rechazar]**. Basta con que uno pulse Aprobar |
 
-- El código lo genera y lo envía una función aparte (`supabase/functions/sms-autonomia`). El agente nunca lo ve antes que ustedes.
-  En la base de datos solo se guarda una versión cifrada (hash) y el código vence a los 15 minutos o tras 3 intentos fallidos.
-- El número de celular no está en GitHub ni en la base de datos: se guarda como secret de la función.
-- Si llega un SMS que no esperaban, **no respondan el código**. Significa que alguien pidió autonomía sin que ustedes lo supieran.
-- Un `RECHAZAR` de admin1 o de info cancela la solicitud.
-
-**Requisito:** una cuenta de **Twilio** (servicio para enviar SMS, se paga por mensaje y cuesta unos centavos de dólar cada uno). Pasos:
-crear la cuenta en twilio.com → comprar un número con SMS → en Supabase, Edge Functions → Secrets, pegar `TWILIO_ACCOUNT_SID`,
-`TWILIO_AUTH_TOKEN`, `TWILIO_FROM` (el número de Twilio) y `TELEFONO_APROBADOR` (el celular en formato internacional,
-p. ej. `+57...` si es de Colombia). Esto lo hacen ustedes; el agente no maneja credenciales.
+- El mensaje de Telegram solo se envía cuando admin1 e info ya aprobaron por correo. Vence a las 48 horas.
+- Solo cuentan los botones pulsados desde los chats de Juan Pablo y Juan Pedro (autorizados en la configuración).
+  Si otra persona pulsa, se ignora y queda registrado.
+- Si llega una solicitud que no esperaban, **pulsen Rechazar**.
+- Un rechazo en cualquiera de los tres pasos cancela la solicitud.
+- Configuración del bot: ver `docs/05-notificaciones-telegram.md`. No requiere ningún servicio pago.
 Las tareas prohibidas (aceptar precios, cambios en Amazon, correo/DNS, bancos, credenciales) **nunca** pueden pasar a autónomas
 desde el correo: la base de datos lo bloquea y solo un socio puede cambiarlas a propósito.

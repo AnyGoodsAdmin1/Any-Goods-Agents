@@ -7,3 +7,4 @@ Ningún agente entra ni consulta Seller Central (acceso_seller_central es prohib
 4. optimizador-de-listings: mejoras sugeridas para los listings con peor desempeño (puede revisar amazon.com como comprador, sin iniciar sesión).
 5. Si falta información, crea solicitudes de información (agrupa todo en pocas preguntas claras, con dónde buscar cada dato).
 Ningún agente cambia nada en Amazon. Las recomendaciones van a bitacora y salen en el próximo resumen para que un socio las aplique.
+Si algo falla o pasa algo urgente (rebotes masivos, marca molesta, error), avisa de inmediato con la función telegram (accion enviar) tipo 'problema'.

@@ -1,28 +1,35 @@
 -- Anygoods LLC — Dar autonomía al agente exige TRES confirmaciones:
---   1) correo de admin1@any-goods.com   2) correo de info@any-goods.com   3) código por SMS al celular del aprobador
--- El número de celular NO se guarda en la base de datos ni en GitHub: vive como secret de la Edge Function (TELEFONO_APROBADOR).
+--   1) correo de admin1@any-goods.com   2) correo de info@any-goods.com
+--   3) botón "Aprobar" en Telegram, pulsado por Juan Pablo o Juan Pedro
+-- Los chat IDs y números NO se guardan en GitHub: los chats autorizados viven en el secret TELEGRAM_CHAT_IDS
+-- de la Edge Function "telegram". Solo esa función (rol service_role) puede registrar la confirmación de Telegram.
 
 create table if not exists public.confirmaciones_autonomia (
   id                bigserial primary key,
   aprobacion_codigo text not null references public.aprobaciones(codigo) on delete cascade,
-  canal             text not null check (canal in ('email_admin1','email_info','sms')),
+  canal             text not null check (canal in ('email_admin1','email_info','telegram')),
   confirmado_por    text not null,
   confirmado_en     timestamptz not null default now(),
   unique (aprobacion_codigo, canal)
 );
 
--- Códigos SMS: solo se guarda el hash (SHA-256), nunca el código en claro.
-create table if not exists public.codigos_sms (
+-- Botones de Telegram: cada mensaje lleva un "nonce" aleatorio; aquí solo se guarda su hash.
+create table if not exists public.botones_telegram (
   id                bigserial primary key,
   aprobacion_codigo text not null references public.aprobaciones(codigo) on delete cascade,
-  codigo_hash       text not null,
+  nonce_hash        text not null,
   expira_en         timestamptz not null,
-  intentos          int not null default 0,
   usado             boolean not null default false,
   creado_en         timestamptz not null default now()
 );
 
--- Reglas de cada confirmación
+-- Chats que pulsaron "Iniciar" en el bot (registro informativo; recibir avisos/aprobar exige estar en TELEGRAM_CHAT_IDS).
+create table if not exists public.telegram_chats (
+  chat_id      bigint primary key,
+  nombre       text,
+  registrado_en timestamptz not null default now()
+);
+
 create or replace function public.validar_confirmacion() returns trigger
 language plpgsql set search_path = '' as $$
 declare v_titulo text; v_estado text;
@@ -40,9 +47,8 @@ begin
   if new.canal = 'email_info' and lower(new.confirmado_por) <> 'info@any-goods.com' then
     raise exception 'La confirmación email_info debe venir de info@any-goods.com';
   end if;
-  -- El SMS solo lo puede registrar la Edge Function (rol service_role), tras verificar el código.
-  if new.canal = 'sms' and current_user <> 'service_role' then
-    raise exception 'La confirmación por SMS solo puede registrarla la función sms-autonomia';
+  if new.canal = 'telegram' and current_user <> 'service_role' then
+    raise exception 'La confirmación por Telegram solo puede registrarla la función telegram';
   end if;
   return new;
 end; $$;
@@ -55,16 +61,19 @@ create or replace function public.solo_service_role() returns trigger
 language plpgsql set search_path = '' as $$
 begin
   if current_user <> 'service_role' then
-    raise exception 'Solo la función sms-autonomia puede manejar códigos SMS';
+    raise exception 'Solo la función telegram puede manejar esta tabla';
   end if;
   return coalesce(new, old);
 end; $$;
 
-drop trigger if exists codigos_sms_guard on public.codigos_sms;
-create trigger codigos_sms_guard before insert or update or delete on public.codigos_sms
+drop trigger if exists botones_telegram_guard on public.botones_telegram;
+create trigger botones_telegram_guard before insert or update or delete on public.botones_telegram
+  for each row execute function public.solo_service_role();
+drop trigger if exists telegram_chats_guard on public.telegram_chats;
+create trigger telegram_chats_guard before insert or update or delete on public.telegram_chats
   for each row execute function public.solo_service_role();
 
--- Nueva regla de promoción: hacen falta las 3 confirmaciones.
+-- Regla de promoción: hacen falta las 3 confirmaciones.
 create or replace function public.bloquear_prohibidos() returns trigger
 language plpgsql set search_path = '' as $$
 begin
@@ -82,17 +91,19 @@ begin
          and a.estado in ('aprobada','ejecutada')
          and (select count(distinct c.canal) from public.confirmaciones_autonomia c
               where c.aprobacion_codigo = a.codigo) = 3) then
-    raise exception 'Para volver autónoma la tarea % hacen falta 3 confirmaciones: correo de admin1, correo de info y código SMS', old.tarea;
+    raise exception 'Para volver autónoma la tarea % hacen falta 3 confirmaciones: correo de admin1, correo de info y Telegram', old.tarea;
   end if;
   return new;
 end; $$;
 
--- RLS: los usuarios normales pueden ver las confirmaciones, pero nadie (salvo service_role) puede tocar los códigos.
 alter table public.confirmaciones_autonomia enable row level security;
-alter table public.codigos_sms enable row level security;
+alter table public.botones_telegram enable row level security;
+alter table public.telegram_chats enable row level security;
 drop policy if exists socios_leer on public.confirmaciones_autonomia;
 create policy socios_leer on public.confirmaciones_autonomia for select to authenticated using (true);
 drop policy if exists socios_insert_email on public.confirmaciones_autonomia;
 create policy socios_insert_email on public.confirmaciones_autonomia for insert to authenticated
   with check (canal in ('email_admin1','email_info'));
--- codigos_sms: sin políticas → inaccesible para anon/authenticated.
+drop policy if exists socios_leer on public.telegram_chats;
+create policy socios_leer on public.telegram_chats for select to authenticated using (true);
+-- botones_telegram: sin políticas → inaccesible para anon/authenticated.

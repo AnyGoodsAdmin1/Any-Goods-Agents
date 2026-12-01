@@ -7,3 +7,4 @@ Ejecuta la rutina de prospección de Anygoods LLC. Lee primero CLAUDE.md y respe
 4. Para cada marca calificada con un canal de contacto, usa el agente redactor-de-outreach para crear los borradores de la secuencia
    y la solicitud en aprobaciones. No envíes nada.
 5. Registra todo en bitacora. Termina con un resumen en español de 5 líneas (el envío a admin1 lo hace la rutina 02).
+Si algo falla o pasa algo urgente (rebotes masivos, marca molesta, error), avisa de inmediato con la función telegram (accion enviar) tipo 'problema'.

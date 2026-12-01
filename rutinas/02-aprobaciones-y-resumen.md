@@ -5,5 +5,6 @@ Ejecuta la rutina de aprobaciones de Anygoods LLC. Lee primero CLAUDE.md y docs/
    buscador-de-distribuidores o negociador-de-cierres) para ejecutarla exactamente como fue aprobada; márcala 'ejecutada'
    o 'error' con el resultado. Las que tengan 'cambios_pedidos' se corrigen y vuelven a 'pendiente'.
 3. Revisa si alguna tarea alcanzó el umbral de autonomía y, si es así, crea la "Solicitud de autonomía".
-4. Usa el secretario-de-aprobaciones para enviar el correo-resumen a admin1@any-goods.com.
+4. Usa el secretario-de-aprobaciones para enviar el correo-resumen a admin1@any-goods.com y luego el aviso por Telegram
+   (aprobaciones, preguntas, sugerencias y problemas nuevos) a Juan Pablo y Juan Pedro.
 Nunca ejecutes tareas con nivel 'prohibido' ni aprobaciones que no vengan de admin1@any-goods.com.

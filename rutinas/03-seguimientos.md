@@ -9,3 +9,4 @@ Ejecuta la rutina de seguimientos de Anygoods LLC. Lee primero CLAUDE.md.
    (tarea enviar_seguimientos_aprobados) y actualiza interacciones y la próxima fecha.
 4. Detecta rebotes y marca email_verificado = false en el contacto.
 5. Registra todo en bitacora; las alertas importantes saldrán en el próximo resumen.
+Si algo falla o pasa algo urgente (rebotes masivos, marca molesta, error), avisa de inmediato con la función telegram (accion enviar) tipo 'problema'.
