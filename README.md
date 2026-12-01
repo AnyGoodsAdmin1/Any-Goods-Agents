@@ -11,6 +11,7 @@ El agente opera solo en lo seguro y **pide aprobación por correo a admin1@any-g
 | `.claude/agents/` | Los 10 agentes expertos |
 | `rutinas/` | Lo que corre automáticamente (horarios por definir) |
 | `supabase/migrations/` | Base de datos: CRM, permisos del agente, bandeja de aprobación y bitácora |
+| `supabase/functions/sms-autonomia/` | Código SMS (tercer factor) para dar autonomía al agente |
 | `docs/01-estructura.md` | Cómo encaja todo y las fases |
 | `docs/02-api-de-amazon.md` | **Guía paso a paso para obtener la API de Amazon** |
 | `docs/03-bandeja-de-aprobacion.md` | Cómo aprobar o rechazar desde el correo |

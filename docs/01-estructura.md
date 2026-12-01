@@ -24,7 +24,7 @@
 | Nivel | Ejemplos | Cómo funciona |
 |---|---|---|
 | **Autónomo** | Buscar e investigar marcas, encontrar contactos, calcular rentabilidad, actualizar CRM, redactar borradores, enviar seguimientos de secuencias aprobadas, informes de Amazon de solo lectura | Lo hace y lo cuenta en el resumen |
-| **Requiere aprobación** | Primer correo a una marca, responder a marcas, escribir a distribuidores, enviar propuestas, proponer llamadas, proponer tareas nuevas | Lo prepara y espera "APROBAR" de admin1 |
+| **Requiere aprobación** | Primer correo a una marca, responder a marcas, escribir a distribuidores, enviar propuestas, proponer llamadas, proponer tareas nuevas | Lo prepara y espera "APROBAR" de admin1. Para volverse autónoma, una tarea necesita además: aprobación de admin1 + info@any-goods.com + código SMS |
 | **Prohibido** | Aceptar precios o términos, firmar, órdenes de compra, cualquier cambio en Amazon, configuración de correo/DNS, bancos y pagos, credenciales, cambiar sus propios permisos | Nunca. Lo bloquea la base de datos y las instrucciones |
 
 Las reglas viven en dos lugares para mayor seguridad: las instrucciones (`CLAUDE.md`) y la base de datos

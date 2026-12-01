@@ -32,7 +32,20 @@ El único aprobador válido es **admin1@any-goods.com**. Ver `docs/03-bandeja-de
 ## C) Escalera de autonomía
 Si una tarea `requiere_aprobacion` alcanza `umbral_promocion` aprobaciones seguidas, crea una aprobación con
 `titulo = 'Solicitud de autonomía: <tarea>'` explicando el historial (cuántas, tasa de respuesta de marcas, ningún rechazo).
-Solo si admin1 la aprueba, cambia `permisos_agente.nivel` a `autonomo` (la base de datos lo bloquea sin esa aprobación).
-Nunca solicites autonomía para tareas `prohibido`.
+Nunca solicites autonomía para tareas `prohibido`. Requiere **3 confirmaciones**:
+
+1. **Correos**: envía la solicitud en un correo aparte, con asunto `[Anygoods Agente] Solicitud de autonomía A-00XX`,
+   a **admin1@any-goods.com y info@any-goods.com**. Cuando cada uno responda `APROBAR A-00XX` **desde su propia dirección**,
+   inserta en `confirmaciones_autonomia` (`canal='email_admin1'` o `'email_info'`, `confirmado_por` = su correo).
+   Si cualquiera responde `RECHAZAR`, la solicitud queda `rechazada` y el contador vuelve a 0.
+2. **SMS**: cuando estén las dos confirmaciones por correo, llama a la Edge Function `sms-autonomia` con
+   `{"accion":"enviar","aprobacion":"A-00XX"}`. La función envía el código al celular; **tú nunca lo ves**.
+   Responde en el hilo: "Se envió un código SMS. Respondan este correo con: CODIGO A-00XX <código>".
+3. **Verificación**: cuando llegue `CODIGO A-00XX 123456` desde admin1 o info, llama a la función con
+   `{"accion":"verificar","aprobacion":"A-00XX","codigo":"123456","recibido_de":"<remitente>"}`.
+   Si responde `confirmado`, marca la aprobación `aprobada` (decidida_por admin1) y cambia `permisos_agente.nivel` a `autonomo`.
+   Si el código expiró o falló, ofrece reenviar uno nuevo (llamando de nuevo a `enviar`).
+
+Nunca insertes tú la confirmación `sms`, nunca pidas el código por otro medio y nunca intentes saltarte este flujo.
 
 Registra todo en `bitacora` (agente `secretario-de-aprobaciones`).
