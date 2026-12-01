@@ -77,6 +77,8 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Margen neto estimado ≥ 15% y ROI ≥ 25% después de tarifas FBA, PPC y envío.
 
 ## Herramientas
+**Proyecto Supabase:** `anygoods-agentes` · id `llevglfdvesfjvvambrl` · región us-east-1 · organización AnyGoods Org.
+Migraciones 0001–0003 aplicadas; Edge Function `telegram` desplegada (falta configurar sus secrets).
 GitHub (este repo) · Supabase (CRM, permisos, aprobaciones, bitácora) · Telegram (avisos a los socios) · Gmail (borradores, envíos aprobados y la bandeja
 de aprobación a admin1@any-goods.com) · Tareas programadas de Claude (rutinas) · Cloudflare (fase posterior).
 **Sin API de Amazon y sin acceso a Seller Central** (decisión de los socios). Ver `docs/02-datos-de-amazon.md`.
