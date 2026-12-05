@@ -68,6 +68,7 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
   Faire, listas de expositores de ferias, prensa. No hacer scraping masivo de Amazon.
 - **Registrar todo en Supabase** y revisar duplicados antes de crear una marca (por nombre o sitio web).
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
+  Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
   Quien diga "no" → `no_contactar = true`, nunca volver a escribir.
 - Hablar con los socios en **español**. Escribir a las marcas en **inglés** profesional y breve.
 

@@ -19,7 +19,7 @@ upfront, keep pricing consistent, and handle listings, ads and FBA logistics so 
 Would you be open to a 15-minute call next week to see if it's a fit?
 
 Best,
-{{socio}} · Anygoods LLC · {{dirección física}}
+{{socio}} · Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326
 If this isn't relevant, just reply "no thanks" and I won't follow up.
 
 ---
@@ -54,4 +54,4 @@ I'm happy to help. Wishing {{marca}} a great {{temporada}}.
 
 Hi {{nombre}}, we're Anygoods LLC, a U.S. online retailer focused on Amazon. We're interested in opening a wholesale account
 for {{marcas / categoría}}. Could you share your account requirements, price list and minimums? We can provide our resale
-certificate and EIN. Thank you, {{socio}} · Anygoods LLC · {{dirección física}}
+certificate and EIN. Thank you, {{socio}} · Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326
