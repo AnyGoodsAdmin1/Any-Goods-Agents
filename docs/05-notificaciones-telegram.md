@@ -10,8 +10,8 @@ Los agentes avisan por Telegram a **Juan Pablo Velásquez** y **Juan Pedro Henri
 | 🚨 Problema | "3 correos rebotaron", "una marca respondió molesta", "llegó una solicitud de autonomía" |
 
 **Qué se puede aprobar por Telegram:** solo las **solicitudes de autonomía**, con los botones [Aprobar] [Rechazar]
-(tercer paso, después de que admin1 e info aprueben por correo; ver `docs/03-bandeja-de-aprobacion.md`).
-Todo lo demás (correos a marcas, respuestas a preguntas) se aprueba por correo desde admin1@any-goods.com.
+(segundo paso, después de que info@any-goods.com apruebe por correo; ver `docs/03-bandeja-de-aprobacion.md`).
+Todo lo demás (correos a marcas, respuestas a preguntas) se aprueba por correo desde info@any-goods.com.
 Si alguien *escribe* "apruebo" en Telegram, no cuenta. Por Telegram nunca se envían claves ni datos sensibles.
 
 ## Configuración (una sola vez, unos 10 minutos)

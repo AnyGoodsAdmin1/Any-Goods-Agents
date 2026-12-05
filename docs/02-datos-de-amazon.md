@@ -9,7 +9,7 @@ ni siquiera para consultar. La regla está en `CLAUDE.md` y en la base de datos 
    - **Qué necesita**, concreto ("Unidades vendidas de los ASIN B0XXXX y B0YYYY en los últimos 30 días").
    - **Para qué** ("calcular cuánto reponer antes de diciembre").
    - **Dónde buscarlo** en Seller Central (menú exacto o reporte a descargar).
-3. La solicitud aparece en el correo-resumen diario a admin1@any-goods.com.
+3. La solicitud aparece en el correo-resumen diario a info@any-goods.com.
 4. Un socio la consulta **personalmente** y responde el correo:
    ```
    RESPUESTA I-0003 B0XXXX vendió 142 unidades, B0YYYY vendió 37. Inventario disponible: 210 y 0.
@@ -18,7 +18,7 @@ ni siquiera para consultar. La regla está en `CLAUDE.md` y en la base de datos 
    Si el dato es un reporte largo, pueden adjuntarlo al correo o subirlo a la carpeta compartida y responder `RESPUESTA I-0005 ver adjunto`.
 5. El agente trabaja **solo** con lo que el socio le dijo y lo registra.
 
-Las respuestas se aceptan de admin1@any-goods.com o info@any-goods.com.
+Las respuestas se aceptan de info@any-goods.com (o de un socio en una conversación directa con Claude).
 
 ## Qué sí puede consultar el agente sin preguntar
 Información **pública**, como la ve cualquier comprador, **sin iniciar sesión**: páginas de producto en amazon.com

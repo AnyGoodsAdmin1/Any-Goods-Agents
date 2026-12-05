@@ -7,7 +7,7 @@ Mientras tanto, cualquiera puede correr una rutina a mano escribiendo en Claude 
 | # | Rutina | Frecuencia sugerida (por definir) | Agentes |
 |---|---|---|---|
 | 01 | `01-prospeccion.md` — buscar, investigar y calificar marcas; preparar correos | Diaria (días hábiles) | cazador, investigador, analista, redactor |
-| 02 | `02-aprobaciones-y-resumen.md` — procesar respuestas de admin1, ejecutar lo aprobado, enviar resumen | 1–2 veces al día | secretario, redactor |
+| 02 | `02-aprobaciones-y-resumen.md` — procesar respuestas de info@any-goods.com, ejecutar lo aprobado, enviar resumen | 1–2 veces al día | secretario, redactor |
 | 03 | `03-seguimientos.md` — revisar respuestas de marcas y enviar seguimientos de secuencias aprobadas | Diaria | redactor, negociador |
 | 04 | `04-operaciones-amazon.md` — análisis con datos que entregan los socios (inventario, salud, Buy Box, PPC) | Semanal | gerente, estratega-ppc, optimizador |
 

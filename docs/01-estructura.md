@@ -12,7 +12,7 @@
                 ▼                         ▼
    Supabase (memoria)              Gmail (correo del agente)
    marcas, contactos,              borradores, envíos aprobados,
-   interacciones, acuerdos,        resumen diario ──► admin1@any-goods.com ──► APROBAR / RECHAZAR
+   interacciones, acuerdos,        resumen diario ──► info@any-goods.com ──► APROBAR / RECHAZAR
    aviso ──► Telegram (Juan Pablo, Juan Pedro): solo informa
    permisos_agente, aprobaciones,
    bitácora
@@ -25,14 +25,14 @@
 | Nivel | Ejemplos | Cómo funciona |
 |---|---|---|
 | **Autónomo** | Buscar e investigar marcas, encontrar contactos, calcular rentabilidad, actualizar CRM, redactar borradores, enviar seguimientos de secuencias aprobadas, analizar datos de Amazon que entregan los socios, pedirles información | Lo hace y lo cuenta en el resumen |
-| **Requiere aprobación** | Primer correo a una marca, responder a marcas, escribir a distribuidores, enviar propuestas, proponer llamadas, proponer tareas nuevas | Lo prepara y espera "APROBAR" de admin1. Para volverse autónoma, una tarea necesita además: aprobación de admin1 + info@any-goods.com + botón Aprobar en Telegram (Juan Pablo o Juan Pedro) |
+| **Requiere aprobación** | Primer correo a una marca, responder a marcas, escribir a distribuidores, enviar propuestas, proponer llamadas, proponer tareas nuevas | Lo prepara y espera "APROBAR" de info@any-goods.com. Para volverse autónoma, una tarea necesita: correo de info@any-goods.com + botón Aprobar en Telegram (Juan Pablo o Juan Pedro) |
 | **Prohibido** | Aceptar precios o términos, firmar, órdenes de compra, usar Seller Central (ni para consultar), cualquier cambio en Amazon, configuración de correo/DNS, bancos y pagos, credenciales, cambiar sus propios permisos | Nunca. Lo bloquea la base de datos y las instrucciones |
 
 Las reglas viven en dos lugares para mayor seguridad: las instrucciones (`CLAUDE.md`) y la base de datos
 (tabla `permisos_agente` con candados que impiden saltárselas).
 
 ## Fases
-1. **Ahora — Base**: crear proyecto Supabase y aplicar migraciones · crear `agente@any-goods.com` y conectar Gmail ·
+1. **Ahora — Base**: crear proyecto Supabase y aplicar migraciones · conectar Gmail con admin1@any-goods.com (buzón del agente) ·
    primeras corridas manuales de la rutina 01 para calibrar la calidad.
 2. **Prospección con aprobación**: activar rutinas 01–03 cuando se definan horarios. Medir respuesta de marcas.
 3. **Autonomía ganada**: las tareas con buen historial piden pasar a autónomas.

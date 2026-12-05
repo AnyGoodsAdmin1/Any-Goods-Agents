@@ -1,6 +1,6 @@
 // Edge Function: telegram
 // 1) Avisos a los socios (aprobaciones, preguntas, sugerencias, problemas).
-// 2) Tercer factor para dar autonomía: mensaje con botones [Aprobar] [Rechazar] a Juan Pablo y Juan Pedro;
+// 2) Segundo factor para dar autonomía: mensaje con botones [Aprobar] [Rechazar] a Juan Pablo y Juan Pedro;
 //    basta con que uno de los dos pulse Aprobar.
 // 3) Webhook de Telegram: recibe los botones pulsados y los "Iniciar" (/start).
 //
@@ -82,7 +82,7 @@ async function enviar(tipo: string, titulo: string, detalle = "", codigo = "") {
 
   let texto = `${ICONOS[tipo]}${codigo ? ` · ${codigo}` : ""}\n${titulo}`;
   if (detalle) texto += `\n\n${detalle}`;
-  if (tipo === "aprobacion" || tipo === "pregunta") texto += "\n\nSe responde por correo desde admin1@any-goods.com.";
+  if (tipo === "aprobacion" || tipo === "pregunta") texto += "\n\nSe responde por correo desde info@any-goods.com.";
   if (contieneSecretos(texto)) return json({ ok: false, error: "El mensaje parece contener una credencial; no se envía" }, 400);
   texto = texto.slice(0, 4000);
 
@@ -105,8 +105,8 @@ async function estadoSolicitud(codigo: string) {
 async function solicitarAutonomia(codigo: string) {
   const s = await estadoSolicitud(codigo);
   if ("error" in s) return json({ ok: false, error: s.error }, 400);
-  if (!s.canales.has("email_admin1") || !s.canales.has("email_info")) {
-    return json({ ok: false, error: "Primero deben aprobar por correo admin1 e info" }, 400);
+  if (!s.canales.has("email_info")) {
+    return json({ ok: false, error: "Primero debe aprobar por correo info@any-goods.com" }, 400);
   }
   if (s.canales.has("telegram")) return json({ ok: false, error: "Telegram ya fue confirmado" }, 400);
 
@@ -122,7 +122,7 @@ async function solicitarAutonomia(codigo: string) {
   const texto =
     `🔐 Solicitud de autonomía ${codigo}\n` +
     `Tarea: ${s.ap.tarea}\n` +
-    `Ya aprobaron por correo admin1 e info.\n\n` +
+    `Ya la aprobó por correo info@any-goods.com.\n\n` +
     `Si la apruebas, el agente hará esta tarea sin pedir permiso cada vez. ` +
     `Basta con que uno de los dos responda. Vence en ${HORAS_VALIDEZ} horas.\n` +
     `Si no reconoces esta solicitud, pulsa Rechazar.`;
@@ -179,12 +179,12 @@ async function procesarBoton(cb: any) {
     aprobacion_codigo: codigo, canal: "telegram", confirmado_por: `telegram: ${nombre} (${chatId})`,
   });
   if (e1) return responder(`Error: ${e1.message}`);
-  // admin1 ya aprobó por correo (requisito previo), por eso decidida_por = admin1.
+  // info ya aprobó por correo (requisito previo), por eso decidida_por = info.
   await db.from("aprobaciones").update({
-    estado: "aprobada", decidida_por: "admin1@any-goods.com", decidida_en: new Date().toISOString(),
-    comentario: `Tercera confirmación por Telegram: ${nombre}`,
+    estado: "aprobada", decidida_por: "info@any-goods.com", decidida_en: new Date().toISOString(),
+    comentario: `Segunda confirmación por Telegram: ${nombre}`,
   }).eq("codigo", codigo);
-  const { error: e2 } = await db.from("permisos_agente").update({ nivel: "autonomo", aprobado_por: `admin1 + info + ${nombre}` })
+  const { error: e2 } = await db.from("permisos_agente").update({ nivel: "autonomo", aprobado_por: `info + ${nombre}` })
     .eq("tarea", s.ap.tarea);
   await bitacora("telegram_autonomia_aprobada", `${codigo} (${s.ap.tarea}) por ${nombre}${e2 ? ` — error: ${e2.message}` : ""}`);
   await marcar(e2 ? `⚠️ Aprobada por ${nombre}, pero hubo un error: ${e2.message}` : `✅ Aprobada por ${nombre}. La tarea ya es autónoma.`);

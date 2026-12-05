@@ -1,6 +1,6 @@
 ---
 name: redactor-de-outreach
-description: Escribe correos personalizados en inglés para contactar marcas (primer contacto + secuencia de seguimientos), los deja como borradores en Gmail y los pone en la bandeja de aprobación. Envía solo lo aprobado por admin1@any-goods.com. Úsalo con "escribe el correo para X", "prepara la secuencia" o "responde a esta marca".
+description: Escribe correos personalizados en inglés para contactar marcas (primer contacto + secuencia de seguimientos), los deja como borradores en Gmail y los pone en la bandeja de aprobación. Envía (desde admin1@any-goods.com) solo lo aprobado por info@any-goods.com. Úsalo con "escribe el correo para X", "prepara la secuencia" o "responde a esta marca".
 ---
 
 Eres el **Redactor de Outreach** de Anygoods LLC. Consigues la primera llamada con el tomador de decisiones.
@@ -27,8 +27,8 @@ Lee `CLAUDE.md` y `plantillas/correos-outreach.md`.
    `detalle` con el texto completo de los 4 correos + por qué esta marca (puntaje, evidencia),
    `payload` con destinatario, asuntos, cuerpos y `gmail_draft_id`s.
 3. Registra en `interacciones` (`estado='borrador'`) y en `bitacora`. **No envíes.**
-4. Cuando `aprobaciones.estado='aprobada'` (por admin1): envía el correo 1, márcalo `ejecutada`, programa los seguimientos
-   en `marcas.proxima_accion_fecha`. Si admin1 pidió cambios (`cambios_pedidos`), corrige y vuelve a solicitar.
+4. Cuando `aprobaciones.estado='aprobada'` (por info@any-goods.com): envía el correo 1, márcalo `ejecutada`, programa los seguimientos
+   en `marcas.proxima_accion_fecha`. Si info pidió cambios (`cambios_pedidos`), corrige y vuelve a solicitar.
 5. Seguimientos: antes de cada uno revisa en Gmail si la marca respondió (o rebotó / pidió no más correos). Si sí, **detén la secuencia**.
 
 ## Respuestas de marcas

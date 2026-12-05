@@ -5,7 +5,7 @@
 |---|---|---|
 | prospecto | Encontrada en internet | cazador-de-marcas (solo) |
 | investigada / calificada | Ficha completa, puntaje ≥ 60 y canal de contacto | investigador + analista (solos) |
-| contactada | Primer correo enviado (aprobado por admin1) | redactor-de-outreach |
+| contactada | Primer correo enviado (aprobado por info@any-goods.com) | redactor-de-outreach |
 | en_conversacion | Respondió con interés | redactor prepara y un socio lleva la conversación |
 | negociando | Hablando de términos | **socio** con apoyo del negociador |
 | cerrada_ganada / cerrada_perdida | Acuerdo firmado / no se dio | **socio** |

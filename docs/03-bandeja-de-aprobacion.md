@@ -1,17 +1,18 @@
 # Bandeja de aprobación por correo
 
-**Aprobador único:** admin1@any-goods.com. Solo las respuestas que vengan de ese correo cuentan.
+**El agente envía desde:** admin1@any-goods.com (su buzón de trabajo).
+**Aprobador único:** info@any-goods.com. Solo las respuestas que vengan de ese correo cuentan; el agente no tiene acceso a ese buzón.
 
 ## Cómo funciona
 ```
 Agentes preparan trabajo ──► Supabase (tabla aprobaciones, estado "pendiente")
                                    │
-             secretario-de-aprobaciones envía 1 correo-resumen
+      secretario-de-aprobaciones envía 1 correo-resumen desde admin1@any-goods.com
                                    ▼
-                         admin1@any-goods.com
+                          info@any-goods.com
                  responde en el mismo hilo: APROBAR / RECHAZAR / CAMBIAR
                                    │
-             secretario lee la respuesta (solo de admin1) y actualiza Supabase
+             secretario lee la respuesta (solo de info@any-goods.com) y actualiza Supabase
                                    ▼
           el agente responsable ejecuta solo lo aprobado y lo anota en la bitácora
 ```
@@ -58,26 +59,24 @@ CÓMO RESPONDER: APROBAR A-0012 / RECHAZAR A-0013 motivo / CAMBIAR A-0014 instru
 ```
 
 ## Requisito técnico
-El conector de Gmail que usan los agentes debe estar conectado a una cuenta desde la que se puedan **enviar** correos a
-admin1@any-goods.com y **leer** sus respuestas. Lo más simple es conectar directamente la cuenta admin1@any-goods.com,
-o una cuenta de agente (por ejemplo `agente@any-goods.com`) que envíe los resúmenes y los correos aprobados a las marcas.
-Recomendación: crear `agente@any-goods.com` en Google Workspace, así queda separado del correo personal de cada socio.
+El conector de Gmail que usan los agentes debe estar iniciado con **admin1@any-goods.com**: desde ahí se envían los resúmenes
+a info@any-goods.com y los correos aprobados a las marcas, y ahí llegan las respuestas.
+**Nunca** conecten info@any-goods.com al agente: si el agente tuviera acceso al buzón que aprueba, podría aprobarse a sí mismo.
 
 ## Escalera de autonomía
 Cuando una tarea que requiere aprobación acumula 20 aprobaciones seguidas sin rechazo, el agente envía una
-**"Solicitud de autonomía: <tarea>"**. Para que la tarea pase a ser autónoma se necesitan **3 confirmaciones**:
+**"Solicitud de autonomía: <tarea>"**. Para que la tarea pase a ser autónoma se necesitan **2 confirmaciones**:
 
 | # | Quién | Cómo |
 |---|---|---|
-| 1 | admin1@any-goods.com | Responde al correo de la solicitud: `APROBAR A-0021` |
-| 2 | info@any-goods.com | Responde desde su propia cuenta: `APROBAR A-0021` |
-| 3 | Juan Pablo **o** Juan Pedro | Llega un mensaje de Telegram con botones **[Aprobar] [Rechazar]**. Basta con que uno pulse Aprobar |
+| 1 | info@any-goods.com | Responde al correo de la solicitud: `APROBAR A-0021` |
+| 2 | Juan Pablo **o** Juan Pedro | Llega un mensaje de Telegram con botones **[Aprobar] [Rechazar]**. Basta con que uno pulse Aprobar |
 
-- El mensaje de Telegram solo se envía cuando admin1 e info ya aprobaron por correo. Vence a las 48 horas.
+- El mensaje de Telegram solo se envía cuando info@any-goods.com ya aprobó por correo. Vence a las 48 horas.
 - Solo cuentan los botones pulsados desde los chats de Juan Pablo y Juan Pedro (autorizados en la configuración).
   Si otra persona pulsa, se ignora y queda registrado.
 - Si llega una solicitud que no esperaban, **pulsen Rechazar**.
-- Un rechazo en cualquiera de los tres pasos cancela la solicitud.
+- Un rechazo en cualquiera de los dos pasos cancela la solicitud.
 - Configuración del bot: ver `docs/05-notificaciones-telegram.md`. No requiere ningún servicio pago.
 Las tareas prohibidas (aceptar precios, cambios en Amazon, correo/DNS, bancos, credenciales) **nunca** pueden pasar a autónomas
 desde el correo: la base de datos lo bloquea y solo un socio puede cambiarlas a propósito.

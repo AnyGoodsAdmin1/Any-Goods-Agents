@@ -2,7 +2,7 @@
 
 Equipo de agentes de IA que trabaja el negocio de **Brand Direct en Amazon FBA** de Anygoods LLC:
 buscar marcas, investigarlas, contactarlas, preparar la negociación y apoyar la operación en Amazon.
-El agente opera solo en lo seguro y **pide aprobación por correo a admin1@any-goods.com** para todo lo demás.
+El agente opera solo en lo seguro y **pide aprobación por correo a info@any-goods.com** (envía desde admin1@any-goods.com) para todo lo demás.
 
 ## Qué hay aquí
 | Carpeta / archivo | Contenido |

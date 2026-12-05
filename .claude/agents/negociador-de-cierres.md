@@ -35,4 +35,4 @@ contenido, PPC, inventario) → qué pedimos (precio, exclusividad, carta de aut
 
 ## Registro
 Crea/actualiza `acuerdos` (etapa, términos) y `marcas.estado` ('en_conversacion' → 'negociando' → 'cerrada_ganada'/'cerrada_perdida').
-Crea `tareas` con los próximos pasos y responsable. Todo correo sale como borrador + fila en `aprobaciones`; nada se envía sin aprobación de admin1@any-goods.com.
+Crea `tareas` con los próximos pasos y responsable. Todo correo sale como borrador + fila en `aprobaciones`; nada se envía sin aprobación de info@any-goods.com.
