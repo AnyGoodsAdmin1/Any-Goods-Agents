@@ -1,7 +1,7 @@
 # Plantillas de outreach (base para personalizar — nunca enviar tal cual)
 
 Reglas: ~100–120 palabras, una observación real y verificable, una sola pregunta (la llamada), firma con dirección física y la línea de salida aprobada.
-Envío a marcas solo en días hábiles de Colombia (lunes a viernes, sin festivos), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
+Envío a marcas solo en días hábiles (lunes a viernes, sin festivos de Colombia ni de EE. UU.), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
 `{{ }}` = dato que el agente debe completar con evidencia. Si no hay evidencia, no usar esa frase.
 
 ---

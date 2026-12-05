@@ -13,3 +13,10 @@ Mientras tanto, cualquiera puede correr una rutina a mano escribiendo en Claude 
 
 Requisitos para activarlas: proyecto de Supabase creado con las migraciones, y conectores de Gmail y Supabase
 habilitados para las tareas programadas.
+
+## Tarea programada activa
+- **"Anygoods: procesar aprobaciones y enviar correos a marcas"** (id `trig_011RwkgDWJRzJXnRt5rqRw7F`): días hábiles a las
+  8:07 y 11:07 a. m. hora Colombia. Lee las respuestas de info@any-goods.com al correo-resumen, registra las decisiones y
+  envía lo aprobado solo en días hábiles (sin festivos de Colombia ni de EE. UU.), de 8:00 a 12:00 hora Colombia.
+- **Requiere** que la tarea tenga los conectores **Gmail (admin1@any-goods.com)** y **Supabase**, agregados desde la
+  pantalla de tareas programadas de claude.ai. Sin ellos se detiene sin enviar nada.
