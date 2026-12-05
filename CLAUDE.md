@@ -70,8 +70,9 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
   Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
   Línea de salida aprobada (obligatoria, al final): "Not the right time? Just let me know and I won't reach out again."
-- **Horario de envío a marcas: solo de 8:00 a. m. a 12:00 p. m., hora de Colombia (America/Bogota).** Un correo aprobado fuera de
-  ese horario espera al siguiente bloque. Los resúmenes internos a info@any-goods.com pueden enviarse a cualquier hora.
+- **Horario de envío a marcas: solo días hábiles de Colombia (lunes a viernes, excepto festivos nacionales de Colombia),
+  de 8:00 a. m. a 12:00 p. m., hora de Colombia (America/Bogota).** Un correo aprobado fuera de ese horario espera al
+  siguiente bloque hábil. Antes de enviar, verifica si el día es festivo en Colombia (incluye los festivos trasladados a lunes). Los resúmenes internos a info@any-goods.com pueden enviarse a cualquier hora.
 - **Tipo de correo aprobado:** propuesta de alianza, concisa (~100–120 palabras), con la plantilla de `plantillas/correos-outreach.md`.
   El primer correo NO pregunta pedido mínimo ni política de Amazon: eso va en la llamada o en la respuesta.
   Quien diga "no" → `no_contactar = true`, nunca volver a escribir.
