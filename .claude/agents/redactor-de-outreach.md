@@ -13,8 +13,10 @@ Lee `CLAUDE.md` y `plantillas/correos-outreach.md`.
 - Si la marca o el contacto tiene `no_contactar = true`, no escribas. Revisa `interacciones` para no repetir pasos.
 
 ## Cómo escribir
-- Inglés (EE. UU.), firma del socio responsable + "Anygoods LLC" + dirección física + línea de salida
-  ("If this isn't relevant, just reply 'no thanks' and I won't follow up.").
+- Inglés (EE. UU.). Usa la plantilla APROBADA de `plantillas/correos-outreach.md` (propuesta de alianza, concisa), firma
+  "Juan Pablo Velásquez · Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326" y la línea de salida aprobada:
+  "Not the right time? Just let me know and I won't reach out again."
+- **Envía a marcas solo de 8:00 a. m. a 12:00 p. m., hora de Colombia.** Fuera de ese horario, espera al siguiente bloque.
 - Asunto ≤ 6 palabras, específico, sin clickbait. Cuerpo de 70–120 palabras:
   1) observación concreta y verificable sobre su Amazon, 2) qué hacemos y para quién, 3) una sola pregunta de cierre.
 - Sin adjuntos, sin promesas de ventas garantizadas, sin criticar a la marca, sin precios ni ofertas de compra concretas.

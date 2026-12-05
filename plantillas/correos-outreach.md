@@ -1,26 +1,33 @@
 # Plantillas de outreach (base para personalizar — nunca enviar tal cual)
 
-Reglas: 70–120 palabras, una observación real y verificable, una sola pregunta, firma con dirección física y línea de salida.
+Reglas: ~100–120 palabras, una observación real y verificable, una sola pregunta (la llamada), firma con dirección física y la línea de salida aprobada.
+Envío a marcas solo de 8:00 a. m. a 12:00 p. m., hora de Colombia.
 `{{ }}` = dato que el agente debe completar con evidencia. Si no hay evidencia, no usar esa frase.
 
 ---
 
-## Correo 1 — Primer contacto
-**Subject:** Your Amazon listings for {{producto}}
+## Correo 1 — Primer contacto: propuesta de alianza (APROBADA por los socios, 2026-12-05)
+Concisa (~100–120 palabras). Solo cambia la primera frase, que debe ser específica y verificable de cada marca.
+No preguntar pedido mínimo ni política de Amazon aquí: eso va en la llamada o en la respuesta.
 
-Hi {{nombre}},
+**Subject:** Growing {{marca}} on Amazon
 
-I was looking at {{marca}} on Amazon and noticed {{observación concreta, p. ej. "your {{producto}} listing has 9 sellers and is
-priced below your website"}}.
+Hi {{nombre o "{{marca}} team"}},
 
-We're Anygoods, a U.S.-based Amazon seller. We partner with brands as their authorized Amazon distributor: we buy inventory
-upfront, keep pricing consistent, and handle listings, ads and FBA logistics so the brand doesn't have to.
+{{Una frase específica y verdadera sobre la marca, p. ej. "Leather dog collars made in the Finger Lakes since 1950 is the kind
+of story that makes a premium pet product stand out."}}
 
-Would you be open to a 15-minute call next week to see if it's a fit?
+Anygoods LLC helps small American brands grow their sales on Amazon. We become your authorized partner there: we buy inventory
+upfront, build and run your listings and ads, and protect your pricing from unauthorized sellers. You get a new sales channel
+with no cost or extra work, plus a monthly sales report.
+
+Would you be open to a 15-minute call next week to explore it?
 
 Best,
-{{socio}} · Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326
-If this isn't relevant, just reply "no thanks" and I won't follow up.
+Juan Pablo Velásquez
+Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326
+
+Not the right time? Just let me know and I won't reach out again.
 
 ---
 
