@@ -19,10 +19,10 @@ oficial de tarifas (verificar antes de calcular, Amazon las actualiza).
 ### Prioridad 1: empezar aquí
 | Categoría | Qué buscar | Qué evitar | Por qué |
 |---|---|---|---|
+| **Juguetes y bebé** *(incluida por decisión de los socios, 2026-12-28)* | Juguetes educativos y de madera, manualidades, rompecabezas y juegos de mesa livianos, accesorios de bebé (baberos, mantas, organizadores, baño) | Juguetes electrónicos o con batería, imanes pequeños, sillas de carro, cunas y productos para dormir, fórmula y comida de bebé, ropa de bebé, artículos grandes | Decisión de los socios. Requiere certificado de seguridad (ver abajo). Margen, comisión y cantidad de marcas pequeñas: sin verificar. |
 | **Mascotas** | Premios (treats), suplementos, aseo (grooming), juguetes resistentes, accesorios premium | Bolsas de comida pesadas, dietas veterinarias (comisión 22 %), acuarios grandes | Los dueños pagan más y son menos sensibles al precio; mucha recompra; márgenes reportados ~20–25 %. Comisión 15 %. |
 | **Hogar y cocina** | Utensilios y gadgets de cocina, organización y almacenamiento, limpieza ecológica, textiles livianos | Pequeños electrodomésticos (son electrónica), vidrio y cerámica frágil, ollas pesadas, muebles | Es la categoría más grande y estable de Amazon; un gadget típico de ~$30 deja ~26 % neto. Comisión 15 %. |
 | **Salud y cuidado personal / Belleza** *(nueva)* | Suplementos y vitaminas, cuidado de la piel natural, cuidado personal, bienestar | Productos con afirmaciones médicas, cosas sin fecha de vencimiento clara, marcas sin certificaciones | Varios análisis la ubican como la categoría más rentable de forma consistente (~22–28 % neto); alta recompra; muchas subcategorías requieren aprobación, lo que aleja competidores. Comisión 8 % hasta $10 y 15 % por encima. |
-| **Juguetes y bebé** *(incluida por decisión de los socios, 2026-12-28)* | Juguetes educativos y de madera, manualidades, rompecabezas y juegos de mesa livianos, accesorios de bebé (baberos, mantas, organizadores, baño) | Juguetes electrónicos o con batería, imanes pequeños, sillas de carro, cunas y productos para dormir, fórmula y comida de bebé, ropa de bebé, artículos grandes | Decisión de los socios. Requiere certificado de seguridad (ver abajo). Margen, comisión y cantidad de marcas pequeñas: sin verificar. |
 
 ### Prioridad 2: después de calibrar con las primeras
 | Categoría | Qué buscar | Qué evitar | Por qué |
@@ -40,7 +40,8 @@ oficial de tarifas (verificar antes de calcular, Amazon las actualiza).
 | Productos grandes o pesados | Las tarifas FBA por tamaño se comen el margen |
 
 ## Cómo lo usan los agentes
-- La rutina 01 **rota una categoría por semana**: Mascotas → Hogar y cocina → Salud y belleza → Juguetes y bebé → Mascotas…
+- La rutina 01 **rota una categoría por semana**: Juguetes y bebé → Mascotas → Hogar y cocina → Salud y belleza → Juguetes y bebé…
+  La semana 1 del año es Juguetes y bebé.
   Las de prioridad 2 entran cuando los socios lo indiquen (o tras 6 semanas, si las de prioridad 1 dan menos de 3 marcas calificadas por semana).
 - Los socios pueden fijar la categoría de una semana creando una tarea en la tabla `tareas` con el título `Categoría de la semana: <categoría>`.
 - En Salud y belleza, el investigador debe revisar además: certificaciones (GMP, NSF), que no haya afirmaciones médicas,

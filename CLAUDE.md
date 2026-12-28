@@ -88,8 +88,8 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Gestión de inventario FBA sin quiebres de stock y reportes mensuales.
 
 ## Categorías objetivo (ver `docs/06-categorias.md`)
-- **Prioridad 1 (rotar una por semana):** Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza ·
-  Juguetes y bebé (exige certificado de seguridad CPC antes de comprar; ver `docs/06-categorias.md`).
+- **Prioridad 1 (rotar una por semana):** Juguetes y bebé (exige certificado de seguridad CPC antes de comprar;
+  ver `docs/06-categorias.md`) · Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza.
 - **Prioridad 2:** Herramientas y mejoras del hogar · Patio y jardín · Deportes y aire libre.
 - **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida,
   ropa/calzado/joyería, productos grandes o pesados.
