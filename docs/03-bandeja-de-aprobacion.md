@@ -42,7 +42,8 @@ Asunto: [Anygoods Agente] Resumen y aprobaciones — 2026-12-03 (3 pendientes)
 A-0012 · Primer correo + secuencia a "Acme Snacks" (CEO: Jane Doe)
    Por qué: puntaje 78. Su producto principal tiene 11 vendedores y está 20% bajo el precio de su web.
    Correo 1 (asunto: "Your Amazon listings for Acme Bars"): <texto completo>
-   Seguimientos: <textos completos>
+   Seguimientos: <textos completos, propios de esa marca>
+   Fuentes: <dato y enlace>
 A-0013 · ...
 
 2) LO QUE HICE SOLO DESDE EL ÚLTIMO RESUMEN

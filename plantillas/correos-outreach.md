@@ -1,58 +1,52 @@
-# Plantillas de outreach (base para personalizar — nunca enviar tal cual)
+# Guía de correos a marcas
 
-Reglas: ~100–120 palabras, una observación real y verificable, una sola pregunta (la llamada), firma con dirección física y la línea de salida aprobada.
-Envío a marcas solo en días hábiles (lunes a viernes, sin festivos de Colombia ni de EE. UU.), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
-`{{ }}` = dato que el agente debe completar con evidencia. Si no hay evidencia, no usar esa frase.
+**No hay plantilla.** Decisión de Juan Pablo, 2026-12-28: cada correo es diferente y está escrito para esa marca.
+Si dos marcas compararan sus correos, no deberían reconocer un mismo molde. El texto anterior ("Growing … on Amazon") y los
+seguimientos estándar están retirados: no se usan.
 
----
+Envío solo en días hábiles (lunes a viernes, sin festivos de EE. UU.; en festivos de Colombia sí se envía), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
 
-## Correo 1 — Primer contacto: propuesta de alianza (APROBADA por los socios, 2026-12-05)
-Concisa (~100–120 palabras). Solo cambia la primera frase, que debe ser específica y verificable de cada marca.
-No preguntar pedido mínimo ni política de Amazon aquí: eso va en la llamada o en la respuesta.
+## Primer correo (inglés, 90 a 150 palabras)
+Tres partes escritas para esa marca:
+1. **Un hecho verdadero** y específico de su historia o de su sitio.
+2. **Un producto concreto**, con su nombre, y por qué funciona bien en Amazon (liviano, sin tallas, fácil de explicar, buen regalo, se recompra).
+3. **Una pregunta final** sobre ese producto, que se pueda contestar en una línea.
 
-**Subject:** Growing {{marca}} on Amazon
+También cambian de una marca a otra el orden, la apertura, la forma de presentar a Anygoods y el asunto. Antes de escribir, leer los
+últimos 15 correos en `aprobaciones` y no repetir frases.
 
-Hi {{nombre o "{{marca}} team"}},
+Lo que se puede decir de Anygoods: compramos a marcas de EE. UU. y vendemos en Amazon, empezamos con un pedido pequeño, hacemos la página
+del producto, los anuncios y el envío, respetamos la política de precios de la marca, estamos en Florida y somos una empresa pequeña.
 
-{{Una frase específica y verdadera sobre la marca, p. ej. "Leather dog collars made in the Finger Lakes since 1950 is the kind
-of story that makes a premium pet product stand out."}}
+## Seguimientos (días 3, 6, 9 y 12, si la marca no contesta)
+Cuatro textos propios de esa marca, de 25 a 60 palabras. Cada uno aporta algo nuevo: otra pregunta, otro producto o un detalle de su sitio.
+El cuarto es la despedida. Se envían como respuesta en el mismo hilo. Se aprueban junto con el primer correo, en una sola aprobación.
 
-Anygoods LLC helps small American brands grow their sales on Amazon. We become your authorized partner there: we buy inventory
-upfront, build and run your listings and ads, and protect your pricing from unauthorized sellers. You get a new sales channel
-with no cost or extra work, plus a monthly sales report.
+## Límites
+- Cada dato sobre la marca necesita una página leída, y su enlace se guarda en `payload.fuentes`. Si las fuentes se contradicen, no se afirma.
+- Si no hay información para las tres partes, se investiga más. Si no alcanza, no se escribe.
+- No decir que usamos o tenemos el producto. No inventar problemas en Amazon. Sin afirmaciones médicas ni promesas de ventas.
+- No proponer ni aceptar precios, mínimos o exclusividad. El primer correo no pregunta el pedido mínimo.
+- Si la marca prohíbe Amazon, no se escribe: `descartada`.
 
-Would you be open to a 15-minute call next week to explore it?
-
-Best,
+## Cierre obligatorio, igual en todos
+```
 Juan Pablo Velásquez
 Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326
 
 Not the right time? Just let me know and I won't reach out again.
+```
 
----
-
-## Correo 2 — Seguimiento 1 (día 4): aportar valor
-**Subject:** Re: Your Amazon listings for {{producto}}
-
-Hi {{nombre}}, a quick idea in case it's useful: {{1 mejora concreta del listing, p. ej. "your main image could show the
-product size; competitors that do this rank above you for '{{keyword}}'"}}. Happy to share a short free audit of your top
-listings. Worth a quick chat?
-
----
-
-## Correo 3 — Seguimiento 2 (día 9): dato o caso
-**Subject:** Re: Your Amazon listings for {{producto}}
-
-Hi {{nombre}}, {{dato verificable o caso real de Anygoods — nunca inventado}}. If Amazon is on your roadmap this year,
-I'd love to compare notes. Does {{día}} or {{día}} work for 15 minutes?
-
----
-
-## Correo 4 — Cierre amable (día 16)
-**Subject:** Closing the loop
-
-Hi {{nombre}}, I don't want to crowd your inbox, so this will be my last note. If managing Amazon ever becomes a priority,
-I'm happy to help. Wishing {{marca}} a great {{temporada}}.
+## Ejemplo del tono aprobado (no copiar sus frases)
+> A family business making [producto] in [lugar] since [año] is a story worth telling, and I think more [clientes] should hear it.
+>
+> I'm Juan Pablo, with Anygoods. We buy from U.S. brands and sell their products on Amazon. Your [producto] caught my attention,
+> especially [versión]. There's no sizing to get wrong, and "made in the USA" gives shoppers a real reason to choose it over a cheaper import.
+>
+> We'd like to start small: buy a first order from you, build a listing that tells your story properly, and take care of the ads and
+> shipping. You'd set the pricing policy, and we'd follow it.
+>
+> Would you be open to having [producto] on Amazon through a partner like us? If you already have someone handling that, I'd be glad to know that too.
 
 ---
 
