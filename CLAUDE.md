@@ -88,9 +88,10 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Gestión de inventario FBA sin quiebres de stock y reportes mensuales.
 
 ## Categorías objetivo (ver `docs/06-categorias.md`)
-- **Prioridad 1 (rotar una por semana):** Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza.
+- **Prioridad 1 (rotar una por semana):** Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza ·
+  Juguetes y bebé (exige certificado de seguridad CPC antes de comprar; ver `docs/06-categorias.md`).
 - **Prioridad 2:** Herramientas y mejoras del hogar · Patio y jardín · Deportes y aire libre.
-- **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida, juguetes, bebés,
+- **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida,
   ropa/calzado/joyería, productos grandes o pesados.
 
 ## Tamaño de Anygoods (ajustar la búsqueda a esto)
@@ -99,7 +100,7 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - La marca debe estar **abierta a revendedores en Amazon**. Si su política prohíbe Amazon o marketplaces → `descartada`.
   Si la política no se encuentra → "Política Amazon: SIN VERIFICAR", y el primer correo debe preguntarlo directamente.
 - Mientras no se confirme que Anygoods está aprobada para comestibles de mascotas y semillas (solicitud I-0001),
-  priorizar productos que no requieren aprobación: juguetes, accesorios, aseo, comederos, herramientas de jardín.
+  priorizar productos que no requieren aprobación: juguetes para mascotas, accesorios, aseo, comederos, herramientas de jardín.
 - Buenas fuentes para marcas pequeñas: Faire (muestra pedido mínimo), directorios "made in USA", ferias regionales.
 
 ## Marca objetivo por defecto

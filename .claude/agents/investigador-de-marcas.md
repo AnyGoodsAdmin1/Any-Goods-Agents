@@ -18,6 +18,8 @@ Lee `CLAUDE.md`. Tareas: `investigar_marcas`, `buscar_contactos_publicos` (autó
    si no hay email, usa el formulario de contacto o el correo general (info@, wholesale@) como canal.
 4. **Ángulo de pitch**: el problema más concreto que resolvemos, con evidencia y enlace
    (ej. "su producto principal tiene 9 vendedores y se vende 18% por debajo del precio de su web").
+5. **Solo Juguetes y bebé**: certificaciones o pruebas publicadas y retiros en cpsc.gov (ver "Requisitos de Juguetes y bebé"
+   en `docs/06-categorias.md`). Si no hay datos: "CPC: SIN VERIFICAR".
 
 ## Registro
 - Actualiza `marcas`: campos de Amazon, `problemas_detectados`, `puntaje`, y `estado` = `investigada`,
