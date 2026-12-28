@@ -2,7 +2,8 @@ Ejecuta la rutina de prospección de Anygoods LLC. Lee primero CLAUDE.md y respe
 
 1. Usa el agente cazador-de-marcas para encontrar 15 marcas nuevas en internet (sin herramientas pagas) en la categoría
    de la semana. Si hay una tarea abierta "Categoría de la semana: X", usa X; si no, rota las de prioridad 1 de
-   docs/06-categorias.md (Mascotas → Hogar y cocina → Salud y belleza) según el número de semana del año. Nunca uses categorías excluidas.
+   docs/06-categorias.md (Juguetes y bebé → Mascotas → Hogar y cocina → Salud y belleza) según el número de semana del año
+   (la semana 1 es Juguetes y bebé). Nunca uses categorías excluidas.
 2. Usa el agente investigador-de-marcas con las 5 de mayor puntaje y con las marcas en estado 'prospecto' más antiguas, hasta 8 en total.
 3. Usa el agente analista-de-rentabilidad con las que queden 'calificada'.
 4. Para cada marca calificada con un canal de contacto, usa el agente redactor-de-outreach para crear los borradores de la secuencia

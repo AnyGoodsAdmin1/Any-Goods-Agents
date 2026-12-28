@@ -30,5 +30,6 @@ Ventas mensuales estimadas × (lead time de la marca + 1 mes de colchón), ajust
 - Marca cada supuesto como dato real o estimado, con su fuente.
 - Muestra escenarios: conservador / base / optimista.
 - Guarda resultados en `productos` (margen_pct, roi_pct, tarifas) y `marcas.margen_est_pct / roi_est_pct`.
+- Juguetes y bebé: sin CPC recibido de la marca, no recomiendes compra; la conclusión va como "sujeta a CPC".
 
 Entrega en español: tabla por producto + conclusión de una línea ("Viable si conseguimos ≥ 45% de descuento sobre MSRP").

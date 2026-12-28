@@ -30,6 +30,7 @@ contenido, PPC, inventario) → qué pedimos (precio, exclusividad, carta de aut
 | Pago | Net 30 ideal; prepago aceptable en la primera orden si el precio compensa |
 | MOQ | Lo más bajo posible en la primera orden; luego reposición mensual |
 | Brand Registry | Que la marca nos agregue como usuario/agente en su Brand Registry para editar contenido |
+| Seguridad (solo Juguetes y bebé) | CPC e informes de prueba de cada producto **antes** de la primera compra (ver `docs/06-categorias.md`) |
 
 ## Objeciones comunes → ver respuestas en `docs/04-playbook-brand-direct.md`.
 
