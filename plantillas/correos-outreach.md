@@ -1,7 +1,7 @@
 # Plantillas de outreach (base para personalizar — nunca enviar tal cual)
 
 Reglas: ~100–120 palabras, una observación real y verificable, una sola pregunta (la llamada), firma con dirección física y la línea de salida aprobada.
-Envío a marcas solo en días hábiles (lunes a viernes, sin festivos de Colombia ni de EE. UU.), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
+Envío a marcas solo en días hábiles (lunes a viernes, sin festivos de EE. UU.; en festivos de Colombia sí se envía), de 8:00 a. m. a 12:00 p. m., hora de Colombia.
 `{{ }}` = dato que el agente debe completar con evidencia. Si no hay evidencia, no usar esa frase.
 
 ---
@@ -31,28 +31,41 @@ Not the right time? Just let me know and I won't reach out again.
 
 ---
 
-## Correo 2 — Seguimiento 1 (día 4): aportar valor
-**Subject:** Re: Your Amazon listings for {{producto}}
+## Seguimientos estándar — días 3, 6, 9 y 12 si la marca no contesta
+Los días se cuentan desde el primer correo. Se envían como respuesta en el mismo hilo, con la misma firma y línea de salida del correo 1.
+**La versión vigente es la fila de `aprobaciones` con `payload.tipo = 'seguimientos_estandar'`**; solo se usa si info@any-goods.com la aprobó.
+`{saludo}` = la línea de saludo del primer correo. `{marca}` = el nombre de la marca en ese correo.
 
-Hi {{nombre}}, a quick idea in case it's useful: {{1 mejora concreta del listing, p. ej. "your main image could show the
-product size; competitors that do this rank above you for '{{keyword}}'"}}. Happy to share a short free audit of your top
-listings. Worth a quick chat?
+### Seguimiento 1 (día 3)
+{saludo}
 
----
+One idea to add to my last note: we can put together a short, free review of how {marca} shows up on Amazon today, with two or
+three improvements you could use whether or not we work together.
 
-## Correo 3 — Seguimiento 2 (día 9): dato o caso
-**Subject:** Re: Your Amazon listings for {{producto}}
+Would you like me to send it over?
 
-Hi {{nombre}}, {{dato verificable o caso real de Anygoods — nunca inventado}}. If Amazon is on your roadmap this year,
-I'd love to compare notes. Does {{día}} or {{día}} work for 15 minutes?
+### Seguimiento 2 (día 6)
+{saludo}
 
----
+Adding a sales channel can sound like a lot of work, so here is how it goes with us: we buy the inventory from you, create and
+run the listings and ads, and send you a monthly sales report. Your team ships an order the way it would for any other retailer.
 
-## Correo 4 — Cierre amable (día 16)
-**Subject:** Closing the loop
+Could we take 15 minutes this week or next to see if {marca} is a good fit?
 
-Hi {{nombre}}, I don't want to crowd your inbox, so this will be my last note. If managing Amazon ever becomes a priority,
-I'm happy to help. Wishing {{marca}} a great {{temporada}}.
+### Seguimiento 3 (día 9)
+{saludo}
+
+Are you the right person to talk to about selling {marca} on Amazon? If someone else handles it, could you point me to them?
+
+And if it's you, I'm happy to answer questions by email instead of a call.
+
+### Seguimiento 4 (día 12)
+{saludo}
+
+I haven't heard back, so this will be my last note. If {marca} ever wants a dependable partner on Amazon, just reply to this
+email and we'll pick it up from there.
+
+Wishing you and the team all the best.
 
 ---
 

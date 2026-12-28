@@ -16,7 +16,7 @@ comprar directamente a las marcas y convertirnos en su distribuidor autorizado (
 | Respaldo wholesale | `buscador-de-distribuidores` |
 | Bandeja de aprobación y resumen diario | `secretario-de-aprobaciones` |
 
-Las rutinas automáticas (qué corre y en qué orden) están en `rutinas/`. Los horarios aún no están definidos.
+Las rutinas automáticas (qué corre y en qué orden) están en `rutinas/`. Las tareas programadas y sus horarios están en `rutinas/README.md`.
 
 ## Autonomía: reglas obligatorias para TODOS los agentes
 La fuente de verdad es la tabla `permisos_agente` en Supabase. **Antes de cualquier acción que salga del agente
@@ -70,10 +70,11 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
   Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
   Línea de salida aprobada (obligatoria, al final): "Not the right time? Just let me know and I won't reach out again."
-- **Horario de envío a marcas: solo días hábiles de Colombia (lunes a viernes, excepto festivos nacionales de Colombia **y festivos federales de
-  EE. UU.**), de 8:00 a. m. a 12:00 p. m., hora de Colombia (America/Bogota).** Un correo aprobado fuera de ese horario espera al
-  siguiente bloque hábil. Antes de enviar, verifica que el día no sea festivo ni en Colombia (incluye los trasladados a lunes)
-  ni en EE. UU. (festivos federales y sus días observados).
+- **Horario de envío a marcas: lunes a viernes, excepto festivos federales de EE. UU. (y sus días observados), de 8:00 a. m. a 12:00 p. m.,
+  hora de Colombia (America/Bogota).** En festivos de Colombia sí se envía (decisión de Juan Pablo, 2026-12-28). Un correo aprobado
+  fuera de ese horario espera al siguiente bloque hábil. Antes de enviar, verifica que el día no sea festivo en EE. UU.
+- **Seguimientos:** si la marca no contesta, los días 3, 6, 9 y 12 desde el primer correo (máximo 5 correos por marca), con el texto
+  estándar aprobado por info@any-goods.com. Se detienen si la marca responde, si el correo rebota o si pide no recibir más.
 - **Procesamiento automático de aprobaciones:** una tarea programada revisa cada día hábil (8:07 y 11:07 a. m. hora Colombia)
   las respuestas de info@any-goods.com al correo-resumen y envía lo aprobado. Los socios no tienen que avisar por chat. Los resúmenes internos a info@any-goods.com pueden enviarse a cualquier hora.
 - **Tipo de correo aprobado:** propuesta de alianza, concisa (~100–120 palabras), con la plantilla de `plantillas/correos-outreach.md`.

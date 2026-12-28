@@ -1,4 +1,6 @@
 Ejecuta la rutina de seguimientos de Anygoods LLC. Lee primero CLAUDE.md.
+Los seguimientos van los días 3, 6, 9 y 12 desde el primer correo. Los envía la tarea programada de las 8:07 y 11:07 a. m.;
+no los envíes también desde aquí si esa tarea está activa.
 
 1. Busca en Gmail respuestas nuevas de marcas y distribuidores a correos de Anygoods. Para cada una, usa el agente
    redactor-de-outreach para clasificarla, detener la secuencia de esa marca y preparar la respuesta como borrador con su
