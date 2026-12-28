@@ -73,11 +73,12 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **Horario de envío a marcas: lunes a viernes, excepto festivos federales de EE. UU. (y sus días observados), de 8:00 a. m. a 12:00 p. m.,
   hora de Colombia (America/Bogota).** En festivos de Colombia sí se envía (decisión de Juan Pablo, 2026-12-28). Un correo aprobado
   fuera de ese horario espera al siguiente bloque hábil. Antes de enviar, verifica que el día no sea festivo en EE. UU.
-- **Seguimientos:** si la marca no contesta, los días 3, 6, 9 y 12 desde el primer correo (máximo 5 correos por marca), con el texto
-  estándar aprobado por info@any-goods.com. Se detienen si la marca responde, si el correo rebota o si pide no recibir más.
+- **Seguimientos:** si la marca no contesta, los días 3, 6, 9 y 12 desde el primer correo (máximo 5 correos por marca), con
+  textos propios de cada marca, aprobados por info@any-goods.com junto con el primer correo. Se detienen si la marca responde, si el correo rebota o si pide no recibir más.
 - **Procesamiento automático de aprobaciones:** una tarea programada revisa cada día hábil (8:07 y 11:07 a. m. hora Colombia)
   las respuestas de info@any-goods.com al correo-resumen y envía lo aprobado. Los socios no tienen que avisar por chat. Los resúmenes internos a info@any-goods.com pueden enviarse a cualquier hora.
-- **Tipo de correo aprobado:** propuesta de alianza, concisa (~100–120 palabras), con la plantilla de `plantillas/correos-outreach.md`.
+- **Estilo de los correos (decisión de Juan Pablo, 2026-12-28):** cada correo es diferente. No hay plantilla: un hecho verdadero de la marca,
+  un producto suyo y por qué encaja en Amazon, y una pregunta sobre ese producto. Cada dato lleva su fuente. Guía: `plantillas/correos-outreach.md`.
   El primer correo NO pregunta pedido mínimo ni política de Amazon: eso va en la llamada o en la respuesta.
   Quien diga "no" → `no_contactar = true`, nunca volver a escribir.
 - Hablar con los socios en **español**. Escribir a las marcas en **inglés** profesional y breve.

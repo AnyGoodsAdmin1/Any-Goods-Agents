@@ -16,11 +16,11 @@ habilitados para las tareas programadas.
 
 ## Tareas programadas activas (lunes a viernes, hora de Colombia, excepto festivos de EE. UU.)
 - **"Anygoods: buscar marcas nuevas cada día"** (id `trig_01TepusZNv1ZJyoH6eEydpiF`): 7:00 a 9:30 a. m. Busca, investiga y califica
-  marcas; deja borradores y solicitudes de aprobación. No envía correos.
+  marcas; deja escritos los correos y sus solicitudes de aprobación. No envía correos.
 - **"Anygoods: enviar el resumen diario de marcas"** (id `trig_01No6GHmiqNXE3Dbc1sfshE7`): 10:00 a. m. Envía el único resumen diario a info@any-goods.com.
 - **"Anygoods: procesar aprobaciones y enviar correos a marcas"** (id `trig_011RwkgDWJRzJXnRt5rqRw7F`): días hábiles a las
   8:07 y 11:07 a. m. hora Colombia. Lee las respuestas de info@any-goods.com al correo-resumen, registra las decisiones y
   envía lo aprobado solo en días hábiles (sin festivos de EE. UU.), de 8:00 a 12:00 hora Colombia.
 - **Requiere** que la tarea tenga los conectores **Gmail (admin1@any-goods.com)** y **Supabase**, agregados desde la
   pantalla de tareas programadas de claude.ai. Sin ellos se detiene sin enviar nada.
-- Esa misma tarea envía los **seguimientos de los días 3, 6, 9 y 12** a las marcas que no contestan, si info@any-goods.com aprobó su texto.
+- Esa misma tarea envía los **seguimientos de los días 3, 6, 9 y 12** a las marcas que no contestan, con los textos propios que info@any-goods.com aprobó para cada marca.

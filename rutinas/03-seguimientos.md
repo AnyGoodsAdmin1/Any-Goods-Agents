@@ -7,7 +7,7 @@ no los envíes también desde aquí si esa tarea está activa.
    solicitud en aprobaciones. Si dicen "no" o piden no recibir más correos: no_contactar = true.
 2. Si una marca muestra interés o pregunta por precios/términos, usa el agente negociador-de-cierres para preparar un brief
    para el socio responsable y crea una tarea en la tabla tareas. El agente no responde sobre precios ni términos.
-3. Para las marcas con secuencia aprobada, sin respuesta y con proxima_accion_fecha vencida, envía el siguiente seguimiento
+3. Para las marcas con secuencia aprobada, sin respuesta y con proxima_accion_fecha vencida, envía el siguiente seguimiento de `payload.seguimientos` de su propia aprobación, sin cambiarlo
    (tarea enviar_seguimientos_aprobados) y actualiza interacciones y la próxima fecha.
 4. Detecta rebotes y marca email_verificado = false en el contacto.
 5. Registra todo en bitacora; las alertas importantes saldrán en el próximo resumen.
