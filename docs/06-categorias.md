@@ -20,17 +20,17 @@ oficial de tarifas (verificar antes de calcular, Amazon las actualiza).
 | Categoría | Qué buscar | Qué evitar | Por qué |
 |---|---|---|---|
 | **Juguetes y bebé** *(incluida por decisión de los socios, 2026-12-28)* | Juguetes educativos y de madera, manualidades, rompecabezas y juegos de mesa livianos, accesorios de bebé (baberos, mantas, organizadores, baño) | Juguetes electrónicos o con batería, imanes pequeños, sillas de carro, cunas y productos para dormir, fórmula y comida de bebé, ropa de bebé, artículos grandes | Decisión de los socios. Requiere certificado de seguridad (ver abajo). Margen, comisión y cantidad de marcas pequeñas: sin verificar. |
+| **Deportes y aire libre** *(en la rotación desde el 2026-12-28, por decisión de Juan Pablo)* | Precio de venta en Amazon de más de US$25: accesorios de camping liviano, pesca, hidratación, fitness | Ropa, calzado y todo lo que lleve tallas, equipos grandes (bicicletas, máquinas), armas y accesorios restringidos | Muchas marcas directas al consumidor que crecen en redes sociales y no dominan Amazon. Comisión 15 %. |
 | **Mascotas** | Premios (treats), suplementos, aseo (grooming), juguetes resistentes, accesorios premium | Bolsas de comida pesadas, dietas veterinarias (comisión 22 %), acuarios grandes | Los dueños pagan más y son menos sensibles al precio; mucha recompra; márgenes reportados ~20–25 %. Comisión 15 %. |
-| **Hogar y cocina** | Utensilios y gadgets de cocina, organización y almacenamiento, limpieza ecológica, textiles livianos | Pequeños electrodomésticos (son electrónica), vidrio y cerámica frágil, ollas pesadas, muebles | Es la categoría más grande y estable de Amazon; un gadget típico de ~$30 deja ~26 % neto. Comisión 15 %. |
-| **Salud y cuidado personal / Belleza** *(nueva)* | Suplementos y vitaminas, cuidado de la piel natural, cuidado personal, bienestar | Productos con afirmaciones médicas, cosas sin fecha de vencimiento clara, marcas sin certificaciones | Varios análisis la ubican como la categoría más rentable de forma consistente (~22–28 % neto); alta recompra; muchas subcategorías requieren aprobación, lo que aleja competidores. Comisión 8 % hasta $10 y 15 % por encima. |
 | **Automotriz** *(agregada por Juan Pablo, 2026-12-28)* | Accesorios de interior con precio de venta en Amazon de más de US$25 (no es nuestro costo): tapetes universales, ambientadores en paquetes o sets, organizadores, fundas universales, kits de limpieza y cuidado | Partes y repuestos, todo lo que dependa del modelo del vehículo (incluidos tapetes a la medida), electrónicos, aerosoles y líquidos inflamables | Bajo riesgo de devolución si el producto sirve para cualquier vehículo (sin verificar con datos). Comisión y envío FBA ~34 % del precio, según Seller Assistant. |
+| **Hogar y cocina** | Utensilios y gadgets de cocina, organización y almacenamiento, limpieza ecológica, textiles livianos | Pequeños electrodomésticos (son electrónica), vidrio y cerámica frágil, ollas pesadas, muebles | Es la categoría más grande y estable de Amazon; un gadget típico de ~$30 deja ~26 % neto. Comisión 15 %. |
+| **Herramientas manuales** *(en la rotación desde el 2026-12-28, por decisión de Juan Pablo)* | Precio de venta en Amazon de más de US$25: juegos de herramientas de mano, accesorios, ferretería liviana, organización de taller | Herramientas eléctricas o con batería (electrónica y litio), productos pesados, piezas que deban ser compatibles con un equipo específico | Marcas de nicho con clientes leales; poco contenido de calidad en Amazon. Comisión 15 %. |
+| **Salud y cuidado personal / Belleza** *(nueva)* | Suplementos y vitaminas, cuidado de la piel natural, cuidado personal, bienestar | Productos con afirmaciones médicas, cosas sin fecha de vencimiento clara, marcas sin certificaciones | Varios análisis la ubican como la categoría más rentable de forma consistente (~22–28 % neto); alta recompra; muchas subcategorías requieren aprobación, lo que aleja competidores. Comisión 8 % hasta $10 y 15 % por encima. |
 
 ### Prioridad 2: después de calibrar con las primeras
 | Categoría | Qué buscar | Qué evitar | Por qué |
 |---|---|---|---|
-| **Herramientas y mejoras del hogar** | Herramientas manuales, accesorios y consumibles (brocas, discos, cintas), ferretería liviana, organización de taller | Herramientas eléctricas con batería (electrónica y litio), productos pesados | Marcas de nicho con clientes leales; poco contenido de calidad en Amazon. Comisión 15 %. |
 | **Patio y jardín** | Jardinería liviana, riego, macetas, decoración exterior pequeña, comederos para aves | Muebles, parrillas (sobretamaño), pesticidas y fertilizantes (regulados y peligrosos), productos muy de temporada | Demanda alta en primavera y verano; marcas regionales sin presencia en Amazon. Comisión 15 %. Ojo con la estacionalidad: comprar inventario antes de marzo. |
-| **Deportes y aire libre** *(nueva)* | Accesorios de fitness, hidratación, camping liviano, recuperación muscular | Equipos grandes (bicicletas, máquinas), armas y accesorios restringidos | Muchas marcas directas al consumidor que crecen en redes sociales y no dominan Amazon. Comisión 15 %. |
 
 ## Descartadas por ahora
 | Categoría | Motivo |
@@ -41,7 +41,8 @@ oficial de tarifas (verificar antes de calcular, Amazon las actualiza).
 | Productos grandes o pesados | Las tarifas FBA por tamaño se comen el margen |
 
 ## Cómo lo usan los agentes
-- La rutina 01 **rota una categoría por semana**: Juguetes y bebé → Mascotas → Hogar y cocina → Salud y belleza → Automotriz → Juguetes y bebé…
+- La rutina 01 **rota una categoría por semana**: Juguetes y bebé → Deportes y aire libre → Mascotas → Automotriz →
+  Hogar y cocina → Herramientas manuales → Salud y belleza → Juguetes y bebé…
   La rotación se cuenta desde el lunes 4 de enero de 2027, que es semana de Juguetes y bebé.
   Las de prioridad 2 entran cuando los socios lo indiquen (o tras 6 semanas, si las de prioridad 1 dan menos de 3 marcas calificadas por semana).
 - Los socios pueden fijar la categoría de una semana creando una tarea en la tabla `tareas` con el título `Categoría de la semana: <categoría>`.

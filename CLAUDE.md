@@ -89,10 +89,11 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Gestión de inventario FBA sin quiebres de stock y reportes mensuales.
 
 ## Categorías objetivo (ver `docs/06-categorias.md`)
-- **Prioridad 1 (rotar una por semana):** Juguetes y bebé (exige certificado de seguridad CPC antes de comprar;
-  ver `docs/06-categorias.md`) · Mascotas · Hogar y cocina · Salud y cuidado personal / Belleza · Automotriz
-  (accesorios de interior como tapetes universales y ambientadores, no partes de carros; precio de venta en Amazon de más de US$25).
-- **Prioridad 2:** Herramientas y mejoras del hogar · Patio y jardín · Deportes y aire libre.
+- **Prioridad 1 (rotar una por semana, en este orden):** Juguetes y bebé (exige certificado de seguridad CPC antes de comprar) ·
+  Deportes y aire libre · Mascotas · Automotriz (accesorios de interior, no partes de carros) · Hogar y cocina ·
+  Herramientas manuales · Salud y cuidado personal / Belleza.
+  Deportes, Automotriz y Herramientas: precio de venta en Amazon de más de US$25 y bajo riesgo de devolución.
+- **Prioridad 2:** Patio y jardín.
 - **Excluidas:** electrónica y pequeños electrodomésticos, productos con baterías de litio, comida,
   ropa/calzado/joyería, productos grandes o pesados.
 
