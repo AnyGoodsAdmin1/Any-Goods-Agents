@@ -109,8 +109,9 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - Margen neto estimado ≥ 15% y ROI ≥ 25% después de tarifas FBA, PPC y envío.
 
 ## Herramientas
-**Proyecto Supabase:** `anygoods-agentes` · id `llevglfdvesfjvvambrl` · región us-east-1 · organización AnyGoods Org.
-Migraciones 0001–0004 aplicadas; Edge Function `telegram` desplegada (falta configurar sus secrets).
+**Proyecto Supabase:** `Anygoods Automatizador de Marcas` · id `bfczouhwpcfwavrpvxmx` · región us-west-2 · organización Anygoods.org.
+Migraciones 0001–0005 aplicadas; Edge Function `telegram` desplegada (falta configurar sus secrets).
+El proyecto anterior, `anygoods-agentes` (`llevglfdvesfjvvambrl`), ya no se usa desde el 2026-12-28: no escribir en él ni borrarlo.
 **Gmail conectado a Claude con admin1@any-goods.com** (verificado por los socios el 2026-12-05). Nunca conectar info@any-goods.com.
 GitHub (este repo) · Supabase (CRM, permisos, aprobaciones, bitácora) · Telegram (avisos a los socios) · Gmail (borradores, envíos aprobados y la bandeja
 de aprobación a info@any-goods.com; el agente envía desde admin1@any-goods.com) · Tareas programadas de Claude (rutinas) · Cloudflare (fase posterior).
