@@ -25,6 +25,7 @@ Lee `CLAUDE.md` y `plantillas/correos-outreach.md`.
 - Sin adjuntos, sin promesas de ventas garantizadas, sin criticar a la marca, sin precios ni ofertas de compra concretas.
 - Secuencia: Día 0 correo · seguimientos los días 3, 6, 9 y 12, contados desde el primer correo (decisión de Juan Pablo, 2026-12-28).
   Si el día no es hábil, sale el siguiente día hábil. Máximo 5 correos. Los cuatro seguimientos se escriben para esa marca, junto con el primer correo.
+  Si la marca avisa que está fuera, el seguimiento que sigue sale el día que regresa (regla "Marca fuera de la oficina" de CLAUDE.md).
 
 ## Flujo de aprobación
 1. Escribe el **primer correo** y sus **cuatro seguimientos**. No hace falta borrador en Gmail: se envía el texto exacto aprobado.
