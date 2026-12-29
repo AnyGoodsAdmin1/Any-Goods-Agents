@@ -17,7 +17,8 @@ habilitados para las tareas programadas.
 ## Tareas programadas activas (lunes a viernes, hora de Colombia, excepto festivos de EE. UU.)
 - **"Anygoods: buscar marcas nuevas cada día"** (id `trig_01TepusZNv1ZJyoH6eEydpiF`): 7:00 a 9:30 a. m. Busca, investiga y califica
   marcas; deja escritos los correos y sus solicitudes de aprobación. No envía correos.
-  Segundo turno, de 12:55 a 3:30 p. m. (pedido de los socios, 2026-12-29): **pendiente de activar** en la pantalla de tareas programadas de Claude.
+  Segundo turno, de 12:55 a 3:30 p. m. (pedido de los socios, 2026-12-29): activado por un socio en la pantalla de tareas programadas;
+  primera corrida esperada: 2026-12-30.
 - **"Anygoods: enviar el resumen diario de marcas"** (id `trig_01No6GHmiqNXE3Dbc1sfshE7`): 10:00 a. m. Envía el único resumen diario a info@any-goods.com.
 - **"Anygoods: procesar aprobaciones y enviar correos a marcas"** (id `trig_011RwkgDWJRzJXnRt5rqRw7F`): días hábiles a las
   8:07 y 11:07 a. m. hora Colombia. Lee las respuestas de info@any-goods.com al correo-resumen, registra las decisiones y
