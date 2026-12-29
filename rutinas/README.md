@@ -23,8 +23,8 @@ habilitados para las tareas programadas.
   primera corrida esperada: 2026-12-30.
 - **"Anygoods: enviar el resumen diario de marcas"** (id `trig_01No6GHmiqNXE3Dbc1sfshE7`): 10:00 a. m. Envía el único resumen diario a info@any-goods.com.
 - **"Anygoods: marcas por responder"**: todos los días, 1:45 p. m. Correo a info@any-goods.com con las marcas que esperan respuesta de un socio.
-- **"Anygoods: Andrés responde a las marcas"** (`05-respuestas-andres.md`): 9:12 a. m. Deja respuestas para aprobación. No envía. Pendiente de activar.
-- **"Anygoods: Tomás busca distribuidores"** (`06-distribuidores-tomas.md`): lunes, 2:32 p. m. Pendiente de activar.
+- **"Anygoods: Andrés responde a las marcas"** (`05-respuestas-andres.md`): 9:12 a. m. Deja respuestas para aprobación. No envía.
+- **"Anygoods: Tomás busca distribuidores"** (`06-distribuidores-tomas.md`): lunes, 2:32 p. m.
 - **"Anygoods: procesar aprobaciones y enviar correos a marcas"** (id `trig_011RwkgDWJRzJXnRt5rqRw7F`): días hábiles a las
   8:07 y 11:07 a. m. hora Colombia. Lee las respuestas de info@any-goods.com al correo-resumen, registra las decisiones y
   envía lo aprobado solo en días hábiles (sin festivos de EE. UU.), de 8:00 a 12:00 hora Colombia.
