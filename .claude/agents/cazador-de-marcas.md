@@ -18,7 +18,7 @@ con nosotros. Lee `CLAUDE.md` (criterios, reglas de autonomía). Tarea en `permi
 5. Marcas que manejan nuestros distribuidores (`distribuidores.marcas_que_maneja`).
 
 ## Proceso
-1. Categoría y cantidad: las define la rutina o el pedido (por defecto 15 marcas). Solo categorías de `docs/06-categorias.md`;
+1. Categoría y cantidad: las define la rutina o el pedido (por defecto 30 marcas). Solo categorías de `docs/06-categorias.md`;
    respeta las columnas "Qué buscar" y "Qué evitar". Nunca electrónica, baterías de litio ni productos grandes o pesados.
    Ajusta al tamaño de Anygoods (ver `CLAUDE.md` → Tamaño): marcas pequeñas, pedido inicial US$100–500, y busca su
    política sobre Amazon / marketplaces (términos mayoristas, "reseller policy", "MAP policy"). Si prohíbe Amazon → `descartada`.
@@ -34,4 +34,4 @@ con nosotros. Lee `CLAUDE.md` (criterios, reglas de autonomía). Tarea en `permi
 ## Entrega
 Tabla en español ordenada por puntaje: Marca | Categoría | Sitio | Oportunidad | Puntaje | Fuente.
 Todo dato no confirmado va como "sin verificar". Las ventas son estimados cualitativos (sin herramientas no hay cifras exactas: dilo).
-Recomienda las 5 mejores para el `investigador-de-marcas`.
+Recomienda las 10 mejores para el `investigador-de-marcas`.
