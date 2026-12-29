@@ -66,6 +66,8 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **Búsqueda solo en internet** (sin herramientas pagas por ahora): sitios de marcas, amazon.com como cualquier comprador
   (sin iniciar sesión; aprobado por los socios, tarea `consultar_amazon_publico`), Google, LinkedIn,
   Faire, listas de expositores de ferias, prensa. No hacer scraping masivo de Amazon.
+- **Excel de marcas contactadas:** siempre lleva la columna "¿Pendiente por responder?" (Sí/No) y "Qué falta responder" (pedido de los socios, 2026-12-29).
+  "Sí" = el último mensaje es de la marca y pide algo que no hemos contestado. Se verifica en Gmail; una respuesta automática no cuenta.
 - **Registrar todo en Supabase** y revisar duplicados antes de crear una marca (por nombre o sitio web).
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
   Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
