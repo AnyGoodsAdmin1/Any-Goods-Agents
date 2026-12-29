@@ -68,6 +68,7 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
   Faire, listas de expositores de ferias, prensa. No hacer scraping masivo de Amazon.
 - **Excel de marcas contactadas:** siempre lleva la columna "¿Pendiente por responder?" (Sí/No) y "Qué falta responder" (pedido de los socios, 2026-12-29).
   "Sí" = el último mensaje es de la marca y pide algo que no hemos contestado. Se verifica en Gmail; una respuesta automática no cuenta.
+  **No incluir a los proveedores actuales** Cherie Sweet Heart y Cleaning Heroes (pedido de los socios).
 - **Registrar todo en Supabase** y revisar duplicados antes de crear una marca (por nombre o sitio web).
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
   Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
