@@ -1,5 +1,10 @@
 Ejecuta la rutina de prospección de Anygoods LLC. Lee primero CLAUDE.md y respeta la tabla permisos_agente de Supabase.
 
+**Dos turnos por día hábil (pedido de los socios, 2026-12-29), hora de Colombia:** mañana, de 6:55 a 9:30 a. m.; tarde, de 12:55 a 3:30 p. m.
+Los límites de abajo (15 marcas nuevas y 8 investigadas) son **por turno**. Los dos turnos usan la misma categoría de la semana.
+En el turno de la tarde: revisa en bitacora y en marcas lo que hizo el de la mañana, busca en fuentes distintas y no repitas marcas.
+Sus correos por aprobar salen en el resumen del siguiente día hábil.
+
 1. Usa el agente cazador-de-marcas para encontrar 15 marcas nuevas en internet (sin herramientas pagas) en la categoría
    de la semana. Si hay una tarea abierta "Categoría de la semana: X", usa X; si no, rota las de prioridad 1 de
    docs/06-categorias.md (Juguetes y bebé → Deportes y aire libre → Mascotas → Automotriz → Hogar y cocina →
