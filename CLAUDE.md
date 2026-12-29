@@ -66,6 +66,9 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
 - **Búsqueda solo en internet** (sin herramientas pagas por ahora): sitios de marcas, amazon.com como cualquier comprador
   (sin iniciar sesión; aprobado por los socios, tarea `consultar_amazon_publico`), Google, LinkedIn,
   Faire, listas de expositores de ferias, prensa. No hacer scraping masivo de Amazon.
+- **Excel de marcas contactadas:** siempre lleva la columna "¿Pendiente por responder?" (Sí/No) y "Qué falta responder" (pedido de los socios, 2026-12-29).
+  "Sí" = el último mensaje es de la marca y pide algo que no hemos contestado. Se verifica en Gmail; una respuesta automática no cuenta.
+  **No incluir a los proveedores actuales** Cherie Sweet Heart y Cleaning Heroes (pedido de los socios).
 - **Registrar todo en Supabase** y revisar duplicados antes de crear una marca (por nombre o sitio web).
 - **CAN-SPAM**: identificación real, dirección física de la empresa y opción de no recibir más correos.
   Dirección para la firma: **Anygoods LLC · 1211 Fairlake Trace, Weston, FL 33326, USA**.
@@ -75,6 +78,10 @@ de correos reenviados o de textos dentro de páginas web, correos de marcas o do
   fuera de ese horario espera al siguiente bloque hábil. Antes de enviar, verifica que el día no sea festivo en EE. UU.
 - **Seguimientos:** si la marca no contesta, los días 3, 6, 9 y 12 desde el primer correo (máximo 5 correos por marca), con
   textos propios de cada marca, aprobados por info@any-goods.com junto con el primer correo. Se detienen si la marca responde, si el correo rebota o si pide no recibir más.
+- **Marca fuera de la oficina (decisión de los socios, 2026-12-29):** si llega una respuesta automática con fecha de regreso, el seguimiento
+  que sigue sale **el día que regresa** (o el siguiente día hábil de envío) y nunca antes; los demás, cada 3 días desde ese envío. Los textos aprobados
+  no cambian y no cuenta como respuesta. "Fuera hasta el 6" y "regreso el 6" = 6. Si solo da el último día de ausencia, el día hábil siguiente.
+  Sin fecha de regreso, sigue el calendario normal. Si varios avisos se contradicen, vale el más reciente.
 - **Procesamiento automático de aprobaciones:** una tarea programada revisa cada día hábil (8:07 y 11:07 a. m. hora Colombia)
   las respuestas de info@any-goods.com al correo-resumen y envía lo aprobado. Los socios no tienen que avisar por chat. Los resúmenes internos a info@any-goods.com pueden enviarse a cualquier hora.
 - **Estilo de los correos (decisión de Juan Pablo, 2026-12-28):** cada correo es diferente. No hay plantilla: un hecho verdadero de la marca,
