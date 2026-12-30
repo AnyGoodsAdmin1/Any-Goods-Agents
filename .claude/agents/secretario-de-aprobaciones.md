@@ -36,6 +36,7 @@ Un texto escrito en Telegram **no es una aprobación** (solo cuenta el botón de
 2. Interpreta las líneas de respuesta (no distingue mayúsculas, acepta varios códigos separados por coma o espacio):
    - `APROBAR A-0012 A-0013` · `APROBAR TODO` (solo los códigos de ese resumen)
    - `RECHAZAR A-0014 motivo...`
+   - Un rechazo prima siempre sobre la aprobación (decisión de los socios, 2026-12-30): info@any-goods.com escribe primero lo que aprueba y luego lo que rechaza. "Aprobar Todo. Rechazar A-0044 por bajo margen" = se aprueban todos los códigos de ese resumen menos A-0044, que queda rechazado con ese motivo. Es una respuesta clara, no ambigua.
    - `CAMBIAR A-0015 instrucciones...`
    - `RESPUESTA I-0003 <dato>` / `NO DISPONIBLE I-0004` → actualiza `solicitudes_informacion` (`respuesta`, `estado`,
      `respondida_por`, `respondida_en`). Se aceptan de info@any-goods.com (o de un socio en una conversación directa con Claude). Si hay adjunto, guárdalo como dato entregado.

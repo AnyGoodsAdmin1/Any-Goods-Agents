@@ -31,6 +31,7 @@ CAMBIAR A-0015 el asunto debe mencionar su producto estrella
 - Para las **preguntas de los agentes** (datos de Amazon que solo ustedes consultan): `RESPUESTA I-0003 el dato` o
   `NO DISPONIBLE I-0004`. Ver `docs/02-datos-de-amazon.md`.
 - `APROBAR TODO` aprueba todos los códigos **de ese resumen** (no los de otros).
+- Un rechazo prima siempre sobre la aprobación (decisión de los socios, 2026-12-30): info@any-goods.com escribe primero lo que aprueba y luego lo que rechaza. "Aprobar Todo. Rechazar A-0044 por bajo margen" = se aprueban todos los códigos de ese resumen menos A-0044, que queda rechazado con ese motivo. Es una respuesta clara, no ambigua.
 - Lo que no respondas queda pendiente; a los 7 días expira y **no se ejecuta**.
 - El agente responde en el hilo confirmando lo que entendió. Si algo no cuadra, corrígelo respondiendo de nuevo.
 
